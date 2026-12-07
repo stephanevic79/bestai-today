@@ -1,6 +1,6 @@
 {
   "ranking_date": "2026-11-22",
-  "retrieved_at": "2026-12-06T15:16:57Z",
+  "retrieved_at": "2026-12-07T18:31:06Z",
   "models": [
     {
       "name": "Gemini 4 Carbon (High)",
@@ -1358,13 +1358,8 @@
       "url": "https://lmarena.ai",
       "score_general": 1416.8613260405973,
       "score_code": null,
-      "has_free_api": true,
-      "free_api_providers": [
-        {
-          "provider": "Google Gemini",
-          "url": "https://go.manifest.build/google-gemini"
-        }
-      ]
+      "has_free_api": false,
+      "free_api_providers": []
     },
     {
       "name": "DeepSeek-V3.1 (Thinking)",
