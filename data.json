@@ -1,6 +1,6 @@
 {
   "ranking_date": "2026-11-22",
-  "retrieved_at": "2026-12-10T21:58:45Z",
+  "retrieved_at": "2026-12-11T22:54:32Z",
   "models": [
     {
       "name": "Gemini 4 Carbon (High)",
@@ -8,7 +8,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1538.8733656178997,
-      "score_code": 1758.0570414737488,
+      "score_code": 1758.3277684907805,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -18,7 +18,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1527.6707454486746,
-      "score_code": 1682.3500702686765,
+      "score_code": 1684.8234526720976,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -48,7 +48,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1511.7703155455783,
-      "score_code": 1741.3572904204975,
+      "score_code": 1742.4537349562445,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -58,7 +58,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1506.1795360065344,
-      "score_code": 1691.741018530125,
+      "score_code": 1692.1918302536774,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -68,7 +68,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1503.6619735295121,
-      "score_code": 1644.4020783599399,
+      "score_code": 1642.7570880343776,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -78,7 +78,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1502.1947940909968,
-      "score_code": 1656.43905564234,
+      "score_code": 1656.908594157353,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -98,7 +98,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1501.5275016749329,
-      "score_code": 1546.5806834255466,
+      "score_code": 1546.2952713295244,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -108,7 +108,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1500.8803494450558,
-      "score_code": 1584.307969837972,
+      "score_code": 1584.1219215525,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -118,7 +118,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1496.7892465167702,
-      "score_code": 1536.7786312053113,
+      "score_code": 1536.7632585142812,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -128,7 +128,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1492.9022275319262,
-      "score_code": 1651.086001229918,
+      "score_code": 1651.6468349553008,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -138,7 +138,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1492.8697235495856,
-      "score_code": 1625.361758282244,
+      "score_code": 1626.4724894908704,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -148,7 +148,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1491.7552175389037,
-      "score_code": 1625.0648161309434,
+      "score_code": 1625.7536131767074,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -158,7 +158,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1489.8288192461714,
-      "score_code": 1557.264520746772,
+      "score_code": 1557.6925849983966,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -168,7 +168,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1489.1400216744582,
-      "score_code": 1588.61561753373,
+      "score_code": 1588.9590784205648,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -178,7 +178,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1484.9138435273762,
-      "score_code": 1670.568807830478,
+      "score_code": 1670.6943239936218,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -188,7 +188,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1483.5168032483698,
-      "score_code": 1533.469787813226,
+      "score_code": 1533.6901275031912,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -198,7 +198,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1483.3737608184583,
-      "score_code": 1555.8592809455995,
+      "score_code": 1555.7457721427172,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -208,7 +208,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1482.809520861872,
-      "score_code": 1499.7100295326534,
+      "score_code": 1500.0963698783564,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -218,7 +218,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1480.0053904777624,
-      "score_code": 1446.5813222933145,
+      "score_code": 1446.7978255405094,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -228,7 +228,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1479.731647527069,
-      "score_code": 1441.4455532839424,
+      "score_code": 1441.2443236375848,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -238,7 +238,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1479.2971128164313,
-      "score_code": 1537.525294004257,
+      "score_code": 1537.799422568153,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -248,7 +248,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1479.180123692261,
-      "score_code": 1541.530239700902,
+      "score_code": 1541.2562156502804,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -258,7 +258,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1477.722342835811,
-      "score_code": 1490.786240520701,
+      "score_code": 1490.5215294371112,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -278,7 +278,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1474.7761478917705,
-      "score_code": 1659.7668169795693,
+      "score_code": 1659.7634960569173,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -298,7 +298,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1474.5716420587655,
-      "score_code": 1621.888232349877,
+      "score_code": 1621.872408011038,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -318,7 +318,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1471.739804277805,
-      "score_code": 1612.405635219774,
+      "score_code": 1612.0122871272201,
       "has_free_api": true,
       "free_api_providers": [
         {
@@ -353,7 +353,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1469.5034703501647,
-      "score_code": 1607.717391239831,
+      "score_code": 1607.7209992046542,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -363,7 +363,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1469.3610736670175,
-      "score_code": 1771.9868528244147,
+      "score_code": 1771.628425648415,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -403,7 +403,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1465.9368559389345,
-      "score_code": 1440.4143068331086,
+      "score_code": 1440.179636338853,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -413,7 +413,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1463.9260899046499,
-      "score_code": 1479.4175256150618,
+      "score_code": 1479.5269957012918,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -433,7 +433,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1462.2808759079671,
-      "score_code": 1508.1664251669058,
+      "score_code": 1508.4467592708204,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -443,7 +443,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1461.5212096915589,
-      "score_code": 1555.315778187011,
+      "score_code": 1555.6107848344159,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -453,7 +453,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1458.934117265021,
-      "score_code": 1680.1190578257824,
+      "score_code": 1681.3744236907082,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -463,7 +463,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1457.836193492526,
-      "score_code": 1227.0092454867602,
+      "score_code": 1226.8804446792044,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -473,7 +473,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1457.7215755989687,
-      "score_code": 1522.1556073430309,
+      "score_code": 1521.9135459040233,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -493,7 +493,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1455.5167084970335,
-      "score_code": 1509.2665633144686,
+      "score_code": 1508.8003146910464,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -513,7 +513,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1453.552603788391,
-      "score_code": 1536.4500946924668,
+      "score_code": 1536.7018593699436,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -523,7 +523,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1452.29658034748,
-      "score_code": 1399.1611782041011,
+      "score_code": 1398.6362886618629,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -533,7 +533,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1451.3484307730323,
-      "score_code": 1448.8016664827758,
+      "score_code": 1448.64462975126,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -543,7 +543,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1451.2981230600003,
-      "score_code": 1376.6369233290884,
+      "score_code": 1376.6979753549329,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -563,7 +563,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1450.7860585038393,
-      "score_code": 1468.8473286064277,
+      "score_code": 1468.7910814405711,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -573,7 +573,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1450.328652041152,
-      "score_code": 1636.1892746052572,
+      "score_code": 1636.2558671209956,
       "has_free_api": true,
       "free_api_providers": [
         {
@@ -618,7 +618,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1448.210242860559,
-      "score_code": 1493.854724627443,
+      "score_code": 1493.7010129719422,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -628,7 +628,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1447.8715364370187,
-      "score_code": 1552.2343722472406,
+      "score_code": 1552.4013435935724,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -638,7 +638,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1446.3453099051171,
-      "score_code": 1481.7873769639666,
+      "score_code": 1481.6048638990774,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -648,7 +648,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1445.928085943252,
-      "score_code": 1435.10217926148,
+      "score_code": 1435.0083746906653,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -658,7 +658,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1445.7343463885259,
-      "score_code": 1747.1652585580662,
+      "score_code": 1748.2810778996247,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -678,7 +678,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1445.0029880609873,
-      "score_code": 1463.8045710556178,
+      "score_code": 1463.7045826731965,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -688,7 +688,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1444.702539532534,
-      "score_code": 1436.6455164307647,
+      "score_code": 1436.323301798691,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -708,7 +708,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1444.5607293394455,
-      "score_code": 1581.5091146927762,
+      "score_code": 1581.4798378114683,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -728,7 +728,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1443.99520904758,
-      "score_code": 1414.2331463419353,
+      "score_code": 1414.319971390222,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -748,7 +748,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1442.8964006543702,
-      "score_code": 1371.011851610022,
+      "score_code": 1370.7766116468106,
       "has_free_api": true,
       "free_api_providers": [
         {
@@ -783,7 +783,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1442.3468506988615,
-      "score_code": 1384.7764481329764,
+      "score_code": 1384.7921119857774,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -793,7 +793,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1441.6715641367923,
-      "score_code": 1540.124678651101,
+      "score_code": 1540.1309548768647,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -803,7 +803,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1441.0866317204095,
-      "score_code": 1764.4106645036923,
+      "score_code": 1764.6781412533594,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -813,7 +813,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1440.249691881732,
-      "score_code": 1507.7745966788166,
+      "score_code": 1506.9942416923916,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -823,7 +823,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1440.203936819952,
-      "score_code": 1342.2006409929588,
+      "score_code": 1341.9634007226787,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -843,7 +843,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1438.477652002522,
-      "score_code": 1385.1227330360514,
+      "score_code": 1384.7142240040666,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -863,7 +863,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1437.7051143246026,
-      "score_code": 1590.4088568146526,
+      "score_code": 1590.3387236780081,
       "has_free_api": true,
       "free_api_providers": [
         {
@@ -882,7 +882,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1437.5951002225488,
-      "score_code": 1400.1480099389032,
+      "score_code": 1399.955990406309,
       "has_free_api": true,
       "free_api_providers": [
         {
@@ -897,7 +897,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1436.723524926444,
-      "score_code": 1216.1334049774523,
+      "score_code": 1215.9248659137545,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -907,7 +907,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1436.347477022373,
-      "score_code": 1434.823729506229,
+      "score_code": 1434.5647003154374,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -927,7 +927,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1436.1250625313428,
-      "score_code": 1462.1464429532298,
+      "score_code": 1461.9027007188918,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -937,7 +937,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1435.3938966393475,
-      "score_code": 1436.062345365356,
+      "score_code": 1435.6764402735992,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -947,7 +947,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1434.9666669480375,
-      "score_code": 1434.3975191990269,
+      "score_code": 1433.5484020784788,
       "has_free_api": true,
       "free_api_providers": [
         {
@@ -962,7 +962,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1434.214589700226,
-      "score_code": 1393.9565329210193,
+      "score_code": 1393.5721353923038,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -972,7 +972,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1434.1781138617516,
-      "score_code": 1358.5071700763074,
+      "score_code": 1357.8072900412099,
       "has_free_api": true,
       "free_api_providers": [
         {
@@ -1017,7 +1017,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1430.1017661392066,
-      "score_code": 1618.2944077963589,
+      "score_code": 1618.4283831759833,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1037,7 +1037,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1428.6973379730562,
-      "score_code": 1233.1120110543081,
+      "score_code": 1232.9006155090667,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1067,7 +1067,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1427.629335769046,
-      "score_code": 1438.170473903533,
+      "score_code": 1437.934324540221,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1077,7 +1077,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1426.2467490898684,
-      "score_code": 1484.0367501074707,
+      "score_code": 1483.9117981874215,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1097,7 +1097,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1426.0173531911273,
-      "score_code": 1690.1460950143826,
+      "score_code": 1692.1327902911673,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1127,7 +1127,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1424.8108090421551,
-      "score_code": 1431.0559592406078,
+      "score_code": 1431.0530757786585,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1137,7 +1137,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1424.5388349278196,
-      "score_code": 1325.702208957802,
+      "score_code": 1325.5407836570787,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1157,7 +1157,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1423.6826965498403,
-      "score_code": 1437.0442733809427,
+      "score_code": 1437.5292761323738,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1187,7 +1187,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1422.3704529873248,
-      "score_code": 1271.950286330355,
+      "score_code": 1271.6932356915177,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1197,7 +1197,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1422.2160922112062,
-      "score_code": 1342.4796671481035,
+      "score_code": 1342.3750312547897,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1207,7 +1207,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1420.729941316447,
-      "score_code": 1262.5925395580553,
+      "score_code": 1262.7298937984324,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1217,7 +1217,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1420.387388515172,
-      "score_code": 1405.3464747718892,
+      "score_code": 1405.276804066707,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1227,7 +1227,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1420.2418000947177,
-      "score_code": 1362.4060325558748,
+      "score_code": 1362.2922117680323,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1307,7 +1307,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1418.4827488209567,
-      "score_code": 1390.845786094542,
+      "score_code": 1390.6448092551423,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1327,7 +1327,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1417.6514362979487,
-      "score_code": 1360.60869518349,
+      "score_code": 1360.5433564452635,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1387,7 +1387,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1416.1197319801345,
-      "score_code": 1255.8885148680783,
+      "score_code": 1255.8906527429742,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1417,7 +1417,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1414.4677694297266,
-      "score_code": 1322.2724138728067,
+      "score_code": 1321.7835703101005,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1427,7 +1427,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1413.9550610439883,
-      "score_code": 1407.7346373550183,
+      "score_code": 1407.5254445641342,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1437,7 +1437,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1413.6650228865892,
-      "score_code": 1569.4527482150067,
+      "score_code": 1570.5660491868202,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1447,7 +1447,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1413.6613007109495,
-      "score_code": 1752.8575450965782,
+      "score_code": 1752.6180143024728,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1457,7 +1457,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1413.329882319853,
-      "score_code": 1769.3399857908898,
+      "score_code": 1772.242950648959,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1477,7 +1477,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1411.9286285080884,
-      "score_code": 1419.2468930557354,
+      "score_code": 1419.0372731458024,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1487,7 +1487,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1411.5727261188408,
-      "score_code": 1398.06946569084,
+      "score_code": 1398.4015637556365,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1507,7 +1507,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1411.1948723749183,
-      "score_code": 1331.7507047841666,
+      "score_code": 1331.568469410607,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1527,7 +1527,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1408.8474600075965,
-      "score_code": 1357.6237762655546,
+      "score_code": 1357.3204936234329,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1537,7 +1537,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1408.3350237902769,
-      "score_code": 1241.701370708971,
+      "score_code": 1241.507404553406,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1547,7 +1547,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1407.4620830030485,
-      "score_code": 1403.312150050526,
+      "score_code": 1403.9564491445474,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1597,7 +1597,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1404.5986195036721,
-      "score_code": 1398.3804094600432,
+      "score_code": 1398.1382252890853,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1617,7 +1617,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1402.8287841496954,
-      "score_code": 1639.6120415910823,
+      "score_code": 1639.4691341312964,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1637,7 +1637,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1401.5632561482544,
-      "score_code": 1358.8551794355687,
+      "score_code": 1359.1753102579096,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1667,7 +1667,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1400.5535384650093,
-      "score_code": 1639.7356736573865,
+      "score_code": 1640.1594772450867,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1677,7 +1677,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1399.559188511735,
-      "score_code": 1159.0006711545552,
+      "score_code": 1158.7892795890984,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1687,7 +1687,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1397.9342815341015,
-      "score_code": 1673.5759706238905,
+      "score_code": 1673.5403707365401,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1697,7 +1697,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1397.829955735574,
-      "score_code": 1593.1935776940302,
+      "score_code": 1594.7467738731896,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1707,7 +1707,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1397.2279861882803,
-      "score_code": 1243.268850677419,
+      "score_code": 1243.1103117566436,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1717,7 +1717,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1396.8269360191211,
-      "score_code": 1357.627315349105,
+      "score_code": 1357.516525517719,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1727,7 +1727,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1396.5372707307115,
-      "score_code": 1330.1010495399528,
+      "score_code": 1330.0771657369064,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1747,7 +1747,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1394.8363670127437,
-      "score_code": 1291.0238193703642,
+      "score_code": 1290.844596331498,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1757,7 +1757,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1394.7579149484304,
-      "score_code": 1253.45529759938,
+      "score_code": 1253.2886898613478,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1787,7 +1787,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1391.8521705779262,
-      "score_code": 1384.045984179764,
+      "score_code": 1383.9319141494348,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1797,7 +1797,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1390.579664131676,
-      "score_code": 1578.048181807753,
+      "score_code": 1577.7266390410168,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1807,7 +1807,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1389.0563016601045,
-      "score_code": 1352.3929137787777,
+      "score_code": 1352.5299434389715,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1827,7 +1827,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1388.3321790220261,
-      "score_code": 1369.1170224145935,
+      "score_code": 1369.1156546236334,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -2122,7 +2122,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1359.3259625322498,
-      "score_code": 1386.0632192996309,
+      "score_code": 1385.9385197935947,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -2152,7 +2152,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1356.4470553026013,
-      "score_code": 1274.5539727774117,
+      "score_code": 1274.4567998357343,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -2162,7 +2162,7 @@
       "type": "paid",
       "url": "https://lmarena.ai",
       "score_general": 1354.77810611503,
-      "score_code": 1169.7255793848205,
+      "score_code": 1169.60887500046,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -2247,7 +2247,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1343.6829566726776,
-      "score_code": 1559.4860068109879,
+      "score_code": 1560.150664006355,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -2277,7 +2277,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1340.1507404059694,
-      "score_code": 1237.238755603846,
+      "score_code": 1237.030919454969,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -2287,7 +2287,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1340.1335904864088,
-      "score_code": 1299.1312892207757,
+      "score_code": 1298.8288029908495,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -2707,7 +2707,7 @@
       "type": "free",
       "url": "https://lmarena.ai",
       "score_general": 1291.1815035832415,
-      "score_code": 1193.3087421371445,
+      "score_code": 1193.0706987461026,
       "has_free_api": false,
       "free_api_providers": []
     },
