@@ -5962,5 +5962,40 @@
     "vendor": "Thinky",
     "type": "free",
     "url": "https://lmarena.ai"
+  },
+  "GPT-6.3 Astra (Max)": {
+    "arena_name": "GPT-6.3 Astra (Max)",
+    "name": "GPT-6.3 Astra (Max)",
+    "vendor": "Openai",
+    "type": "paid",
+    "url": "https://lmarena.ai"
+  },
+  "Gemini 4 Neon (xHigh)": {
+    "arena_name": "Gemini 4 Neon (xHigh)",
+    "name": "Gemini 4 Neon (xHigh)",
+    "vendor": "Google",
+    "type": "paid",
+    "url": "https://lmarena.ai"
+  },
+  "Gemini 4 Hydrogen (xHigh)": {
+    "arena_name": "Gemini 4 Hydrogen (xHigh)",
+    "name": "Gemini 4 Hydrogen (xHigh)",
+    "vendor": "Google",
+    "type": "paid",
+    "url": "https://lmarena.ai"
+  },
+  "Muse Ember (Max)": {
+    "arena_name": "Muse Ember (Max)",
+    "name": "Muse Ember (Max)",
+    "vendor": "Meta",
+    "type": "paid",
+    "url": "https://lmarena.ai"
+  },
+  "MiniMax-M4": {
+    "arena_name": "MiniMax-M4",
+    "name": "MiniMax-M4",
+    "vendor": "Minimax",
+    "type": "paid",
+    "url": "https://lmarena.ai"
   }
 }
