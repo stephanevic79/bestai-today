@@ -5997,5 +5997,19 @@
     "vendor": "Minimax",
     "type": "paid",
     "url": "https://lmarena.ai"
+  },
+  "Gemini Helium (xHigh)": {
+    "arena_name": "Gemini Helium (xHigh)",
+    "name": "Gemini Helium (xHigh)",
+    "vendor": "Google",
+    "type": "paid",
+    "url": "https://lmarena.ai"
+  },
+  "Muse Ember 1.0 (Max)": {
+    "arena_name": "Muse Ember 1.0 (Max)",
+    "name": "Muse Ember 1.0 (Max)",
+    "vendor": "Meta",
+    "type": "paid",
+    "url": "https://lmarena.ai"
   }
 }
