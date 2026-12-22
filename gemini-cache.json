@@ -6011,5 +6011,19 @@
     "vendor": "Meta",
     "type": "paid",
     "url": "https://lmarena.ai"
+  },
+  "Mistral 5 Flash (max)": {
+    "arena_name": "Mistral 5 Flash (max)",
+    "name": "Mistral 5 Flash (max)",
+    "vendor": "Mistral",
+    "type": "free",
+    "url": "https://lmarena.ai"
+  },
+  "Mistral 5 Nano (max)": {
+    "arena_name": "Mistral 5 Nano (max)",
+    "name": "Mistral 5 Nano (max)",
+    "vendor": "Mistral",
+    "type": "free",
+    "url": "https://lmarena.ai"
   }
 }
