@@ -6025,5 +6025,12 @@
     "vendor": "Mistral",
     "type": "free",
     "url": "https://lmarena.ai"
+  },
+  "Kimi K3.2 Flash (Max)": {
+    "arena_name": "Kimi K3.2 Flash (Max)",
+    "name": "Kimi K3.2 Flash (Max)",
+    "vendor": "Moonshot",
+    "type": "paid",
+    "url": "https://lmarena.ai"
   }
 }

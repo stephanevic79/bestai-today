@@ -1,14 +1,14 @@
 {
-  "ranking_date": "2026-12-20",
-  "retrieved_at": "2026-12-23T13:08:40Z",
+  "ranking_date": "2026-12-23",
+  "retrieved_at": "2026-12-24T13:16:59Z",
   "models": [
     {
       "name": "GPT-6.3 Astra (Max)",
       "vendor": "Openai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1547.456451595716,
-      "score_code": 1939.4544139714376,
+      "score_general": 1548.2521076745115,
+      "score_code": 1938.3975060274092,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -17,8 +17,8 @@
       "vendor": "Google",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1538.6930577853627,
-      "score_code": 1759.1992394572972,
+      "score_general": 1538.7409259117471,
+      "score_code": 1758.405655629294,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -27,8 +27,8 @@
       "vendor": "Google",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1531.2355509568765,
-      "score_code": 1684.2325969726348,
+      "score_general": 1531.4741748955003,
+      "score_code": 1684.1341682673205,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -37,8 +37,8 @@
       "vendor": "Google",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1524.1264588842605,
-      "score_code": 1761.2524209820704,
+      "score_general": 1526.7574873597277,
+      "score_code": 1761.6882551848307,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -47,8 +47,8 @@
       "vendor": "Anthropic",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1511.0999295747567,
-      "score_code": 1743.6526753744224,
+      "score_general": 1510.9397240855683,
+      "score_code": 1742.2673895971302,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -57,7 +57,7 @@
       "vendor": "Anthropic",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1510.4751662754186,
+      "score_general": 1509.8506013987258,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -67,8 +67,8 @@
       "vendor": "Google",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1506.6021389722941,
-      "score_code": 1697.7572430978921,
+      "score_general": 1506.231634846809,
+      "score_code": 1696.668113918533,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -77,8 +77,8 @@
       "vendor": "Anthropic",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1506.2225238813933,
-      "score_code": 1692.059746790495,
+      "score_general": 1506.066162731855,
+      "score_code": 1691.8795329630584,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -87,8 +87,8 @@
       "vendor": "Meta",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1505.4882280573588,
-      "score_code": 1643.0708672225146,
+      "score_general": 1505.066796468966,
+      "score_code": 1644.1325390523207,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -97,8 +97,8 @@
       "vendor": "Google",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1503.9145420648908,
-      "score_code": 1756.1900550299056,
+      "score_general": 1503.7991654927982,
+      "score_code": 1755.9255360968668,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -107,8 +107,8 @@
       "vendor": "Anthropic",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1502.2324317985492,
-      "score_code": 1656.8167742633086,
+      "score_general": 1502.0816565410942,
+      "score_code": 1656.6684660252504,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -117,8 +117,8 @@
       "vendor": "Anthropic",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1501.4398527689566,
-      "score_code": 1546.7884182356188,
+      "score_general": 1501.5315744331956,
+      "score_code": 1546.4666323576798,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -127,8 +127,8 @@
       "vendor": "Google",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1500.2295776350581,
-      "score_code": 1584.5880678324752,
+      "score_general": 1501.0046311124015,
+      "score_code": 1585.2057832810465,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -137,8 +137,8 @@
       "vendor": "Anthropic",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1496.535025402583,
-      "score_code": 1536.836829877203,
+      "score_general": 1496.5276399059153,
+      "score_code": 1536.6810737641858,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -147,8 +147,8 @@
       "vendor": "Meta",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1492.6969105215483,
-      "score_code": 1651.0095667260011,
+      "score_general": 1492.5868593572795,
+      "score_code": 1650.9101978080516,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -157,8 +157,8 @@
       "vendor": "Xiaomi",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1492.2069646049276,
-      "score_code": 1624.1734784554687,
+      "score_general": 1492.1969564748456,
+      "score_code": 1624.635823553465,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -167,8 +167,8 @@
       "vendor": "Anthropic",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1491.7702205043292,
-      "score_code": 1625.5849014661399,
+      "score_general": 1491.712543042207,
+      "score_code": 1625.3973979148864,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -177,8 +177,8 @@
       "vendor": "Anthropic",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1489.9878229085934,
-      "score_code": 1557.3494856118668,
+      "score_general": 1489.9493346602794,
+      "score_code": 1557.4649902845213,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -187,8 +187,8 @@
       "vendor": "Google",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1489.8088468506585,
-      "score_code": 1589.3018371016638,
+      "score_general": 1489.8778666335888,
+      "score_code": 1589.454310931208,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -197,8 +197,8 @@
       "vendor": "Alibaba",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1486.0375504793537,
-      "score_code": 1670.7757907190721,
+      "score_general": 1486.79758174596,
+      "score_code": 1670.6930689433698,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -207,8 +207,8 @@
       "vendor": "Meta",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1483.9985364340275,
-      "score_code": 1533.4620211089268,
+      "score_general": 1484.4008566928355,
+      "score_code": 1533.4538888069603,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -217,8 +217,8 @@
       "vendor": "Anthropic",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1483.439325127759,
-      "score_code": 1555.7640736061835,
+      "score_general": 1483.3579320548674,
+      "score_code": 1555.7599013980853,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -227,8 +227,8 @@
       "vendor": "Google",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1483.036516817368,
-      "score_code": 1499.5793482063132,
+      "score_general": 1482.7593221109573,
+      "score_code": 1499.491123540505,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -237,8 +237,8 @@
       "vendor": "Google",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1480.3056558373535,
-      "score_code": 1446.5619028207343,
+      "score_general": 1480.1278216309152,
+      "score_code": 1446.6084283115565,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -247,7 +247,7 @@
       "vendor": "Anthropic",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1480.2178439269655,
+      "score_general": 1479.7025996303764,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -257,18 +257,8 @@
       "vendor": "Google",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1479.6521159453418,
-      "score_code": 1441.5120605830625,
-      "has_free_api": false,
-      "free_api_providers": []
-    },
-    {
-      "name": "Muse Spark 1.1",
-      "vendor": "Meta",
-      "type": "paid",
-      "url": "https://lmarena.ai",
-      "score_general": 1479.466925429908,
-      "score_code": 1541.100999282036,
+      "score_general": 1479.5736084154405,
+      "score_code": 1441.4794799883357,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -277,8 +267,18 @@
       "vendor": "Google",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1479.347799021577,
-      "score_code": 1537.946576842412,
+      "score_general": 1479.5425815252615,
+      "score_code": 1538.1705947104915,
+      "has_free_api": false,
+      "free_api_providers": []
+    },
+    {
+      "name": "Muse Spark 1.1",
+      "vendor": "Meta",
+      "type": "paid",
+      "url": "https://lmarena.ai",
+      "score_general": 1479.417640852043,
+      "score_code": 1541.1930682057127,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -287,8 +287,8 @@
       "vendor": "Google",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1477.898659704427,
-      "score_code": 1490.481555427465,
+      "score_general": 1477.7336145184936,
+      "score_code": 1490.6832101937323,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -297,18 +297,8 @@
       "vendor": "Zai",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1476.5533752925373,
-      "score_code": 1620.701772325781,
-      "has_free_api": false,
-      "free_api_providers": []
-    },
-    {
-      "name": "Muse Spark",
-      "vendor": "Meta",
-      "type": "paid",
-      "url": "https://lmarena.ai",
-      "score_general": 1474.7123820880374,
-      "score_code": null,
+      "score_general": 1476.1435760660343,
+      "score_code": 1619.9564528996812,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -317,8 +307,18 @@
       "vendor": "Moonshot",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1474.711009462418,
-      "score_code": 1659.3684124053193,
+      "score_general": 1474.9287507928684,
+      "score_code": 1659.4490599630126,
+      "has_free_api": false,
+      "free_api_providers": []
+    },
+    {
+      "name": "Muse Spark",
+      "vendor": "Meta",
+      "type": "paid",
+      "url": "https://lmarena.ai",
+      "score_general": 1474.562104651558,
+      "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -327,17 +327,7 @@
       "vendor": "Alibaba",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1474.51773453434,
-      "score_code": null,
-      "has_free_api": false,
-      "free_api_providers": []
-    },
-    {
-      "name": "GPT-5.5 (High)",
-      "vendor": "Openai",
-      "type": "paid",
-      "url": "https://lmarena.ai",
-      "score_general": 1471.3004743457518,
+      "score_general": 1474.3561580636542,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -347,18 +337,18 @@
       "vendor": "Alibaba",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1471.1252325655364,
+      "score_general": 1471.2173394095853,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
     },
     {
-      "name": "Claude Sonnet 5.5 (xHigh)",
-      "vendor": "Anthropic",
+      "name": "GPT-5.5 (High)",
+      "vendor": "Openai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1470.0609867923954,
-      "score_code": 1771.2960801777858,
+      "score_general": 1471.2087043414317,
+      "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -367,8 +357,8 @@
       "vendor": "Zai",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1469.5876174474665,
-      "score_code": 1612.2163454547717,
+      "score_general": 1470.2925497106962,
+      "score_code": 1612.314847954061,
       "has_free_api": true,
       "free_api_providers": [
         {
@@ -382,8 +372,18 @@
       "vendor": "Zai",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1469.568716378476,
-      "score_code": 1608.0922426475522,
+      "score_general": 1469.7083590433585,
+      "score_code": 1608.0995416766377,
+      "has_free_api": false,
+      "free_api_providers": []
+    },
+    {
+      "name": "Claude Sonnet 5.5 (xHigh)",
+      "vendor": "Anthropic",
+      "type": "paid",
+      "url": "https://lmarena.ai",
+      "score_general": 1469.5500153841062,
+      "score_code": 1770.910618718725,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -392,7 +392,7 @@
       "vendor": "Openai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1468.9426191941452,
+      "score_general": 1468.8913996211209,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -402,7 +402,7 @@
       "vendor": "Baidu",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1467.8263226556235,
+      "score_general": 1468.003294375491,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -412,7 +412,7 @@
       "vendor": "Openai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1466.24581237453,
+      "score_general": 1466.3284449910193,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -422,8 +422,8 @@
       "vendor": "Google",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1466.104228077338,
-      "score_code": 1440.2881440111287,
+      "score_general": 1466.1070882608497,
+      "score_code": 1440.296084740054,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -432,8 +432,8 @@
       "vendor": "Meta",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1464.9601984781898,
-      "score_code": 1582.6174498545602,
+      "score_general": 1466.0200598058877,
+      "score_code": 1583.964688447761,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -442,8 +442,8 @@
       "vendor": "Xiaomi",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1463.763873916889,
-      "score_code": 1479.4156421852927,
+      "score_general": 1463.7846408258756,
+      "score_code": 1479.555098048963,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -452,8 +452,8 @@
       "vendor": "Zai",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1462.5100715330339,
-      "score_code": 1508.6431024091235,
+      "score_general": 1462.5980804889255,
+      "score_code": 1508.7701691015748,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -462,18 +462,8 @@
       "vendor": "Anthropic",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1461.7433907406441,
-      "score_code": 1555.8467799665746,
-      "has_free_api": false,
-      "free_api_providers": []
-    },
-    {
-      "name": "Kimi K3.1 Pro (Max)",
-      "vendor": "Moonshot",
-      "type": "free",
-      "url": "https://lmarena.ai",
-      "score_general": 1461.1529677159651,
-      "score_code": 1681.112656049685,
+      "score_general": 1461.9347715877716,
+      "score_code": 1555.6233510422517,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -482,8 +472,8 @@
       "vendor": "Anthropic",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1457.8683030960608,
-      "score_code": 1522.0750735698155,
+      "score_general": 1457.9964220479374,
+      "score_code": 1522.1395321157197,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -492,8 +482,8 @@
       "vendor": "Google",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1457.7969428996437,
-      "score_code": 1227.061267693885,
+      "score_general": 1457.8455130961224,
+      "score_code": 1226.956118590059,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -502,8 +492,18 @@
       "vendor": "Openai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1457.43629355546,
+      "score_general": 1457.3871004568678,
       "score_code": null,
+      "has_free_api": false,
+      "free_api_providers": []
+    },
+    {
+      "name": "Kimi K3.1 Pro (Max)",
+      "vendor": "Moonshot",
+      "type": "free",
+      "url": "https://lmarena.ai",
+      "score_general": 1457.1834904860052,
+      "score_code": 1681.5639331654734,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -512,8 +512,18 @@
       "vendor": "Moonshot",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1456.051369248881,
-      "score_code": 1508.554803933012,
+      "score_general": 1456.1380446761036,
+      "score_code": 1508.5989319762941,
+      "has_free_api": false,
+      "free_api_providers": []
+    },
+    {
+      "name": "Kimi K3.2 Flash (Max)",
+      "vendor": "Moonshot",
+      "type": "paid",
+      "url": "https://lmarena.ai",
+      "score_general": 1454.3110694213942,
+      "score_code": 1779.7868481728156,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -522,7 +532,7 @@
       "vendor": "Alibaba",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1454.136277620502,
+      "score_general": 1454.0246349774402,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -532,8 +542,8 @@
       "vendor": "Anthropic",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1453.2698497396434,
-      "score_code": 1536.6821429024108,
+      "score_general": 1453.3083694114398,
+      "score_code": 1536.7575961715388,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -542,8 +552,8 @@
       "vendor": "Openai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1452.4651228478288,
-      "score_code": 1398.563434293313,
+      "score_general": 1452.389879973507,
+      "score_code": 1398.3174657404156,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -552,28 +562,8 @@
       "vendor": "Deepseek",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1451.9105598387034,
-      "score_code": 1448.7287503421587,
-      "has_free_api": false,
-      "free_api_providers": []
-    },
-    {
-      "name": "Grok 4.20 Beta (Reasoning, 0309)",
-      "vendor": "Xai",
-      "type": "paid",
-      "url": "https://lmarena.ai",
-      "score_general": 1451.5038355128625,
-      "score_code": 1376.5046351235574,
-      "has_free_api": false,
-      "free_api_providers": []
-    },
-    {
-      "name": "Grok 4.20 Multi-Agent Beta (0309)",
-      "vendor": "Xai",
-      "type": "paid",
-      "url": "https://lmarena.ai",
-      "score_general": 1451.3370637512242,
-      "score_code": null,
+      "score_general": 1451.7911770574146,
+      "score_code": 1448.605251037167,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -582,8 +572,8 @@
       "vendor": "Xiaomi",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1451.1765078297642,
-      "score_code": 1635.5036070812862,
+      "score_general": 1451.6302961589768,
+      "score_code": 1635.6849078781433,
       "has_free_api": true,
       "free_api_providers": [
         {
@@ -593,12 +583,32 @@
       ]
     },
     {
+      "name": "Grok 4.20 Beta (Reasoning, 0309)",
+      "vendor": "Xai",
+      "type": "paid",
+      "url": "https://lmarena.ai",
+      "score_general": 1451.5210144233824,
+      "score_code": 1376.5450466719076,
+      "has_free_api": false,
+      "free_api_providers": []
+    },
+    {
+      "name": "Grok 4.20 Multi-Agent Beta (0309)",
+      "vendor": "Xai",
+      "type": "paid",
+      "url": "https://lmarena.ai",
+      "score_general": 1451.2791349641707,
+      "score_code": null,
+      "has_free_api": false,
+      "free_api_providers": []
+    },
+    {
       "name": "Claude Opus 4.5 (20251101)",
       "vendor": "Anthropic",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1450.7857828292822,
-      "score_code": 1468.7510824302371,
+      "score_general": 1450.6847531536368,
+      "score_code": 1468.5605505299247,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -607,7 +617,7 @@
       "vendor": "Openai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1449.1091417145801,
+      "score_general": 1449.151724349445,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -617,7 +627,7 @@
       "vendor": "Amazon",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1448.8849437730635,
+      "score_general": 1448.9608690233654,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -627,7 +637,7 @@
       "vendor": "Bytedance",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1448.8389022308095,
+      "score_general": 1448.8357154821215,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -637,8 +647,8 @@
       "vendor": "Anthropic",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1448.2093342340115,
-      "score_code": 1494.0238944791067,
+      "score_general": 1448.1961499688446,
+      "score_code": 1494.222848243423,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -647,8 +657,8 @@
       "vendor": "Xai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1447.7778497961863,
-      "score_code": 1552.793704960547,
+      "score_general": 1447.9300239627814,
+      "score_code": 1552.8259930155177,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -657,18 +667,8 @@
       "vendor": "Alibaba",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1446.4390848682533,
-      "score_code": 1481.6942415487308,
-      "has_free_api": false,
-      "free_api_providers": []
-    },
-    {
-      "name": "GLM-5",
-      "vendor": "Zai",
-      "type": "free",
-      "url": "https://lmarena.ai",
-      "score_general": 1446.1275012487597,
-      "score_code": 1434.9849697703394,
+      "score_general": 1446.0911879484197,
+      "score_code": 1481.4932027056186,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -677,8 +677,18 @@
       "vendor": "Openai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1446.0071084492508,
-      "score_code": 1750.0475400079235,
+      "score_general": 1446.0776553317246,
+      "score_code": 1750.067416752082,
+      "has_free_api": false,
+      "free_api_providers": []
+    },
+    {
+      "name": "GLM-5",
+      "vendor": "Zai",
+      "type": "free",
+      "url": "https://lmarena.ai",
+      "score_general": 1445.7630641729547,
+      "score_code": 1434.97088834036,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -687,27 +697,7 @@
       "vendor": "Nvidia",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1445.704474905329,
-      "score_code": null,
-      "has_free_api": false,
-      "free_api_providers": []
-    },
-    {
-      "name": "MiniMax-M4",
-      "vendor": "Minimax",
-      "type": "paid",
-      "url": "https://lmarena.ai",
-      "score_general": 1445.204156981751,
-      "score_code": 1732.2402930843655,
-      "has_free_api": false,
-      "free_api_providers": []
-    },
-    {
-      "name": "Grok 4.20 Beta 1",
-      "vendor": "Xai",
-      "type": "paid",
-      "url": "https://lmarena.ai",
-      "score_general": 1444.8804939780534,
+      "score_general": 1445.2893801015693,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -717,8 +707,8 @@
       "vendor": "Deepseek",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1444.8657857047156,
-      "score_code": 1463.7052589238253,
+      "score_general": 1444.9770773409687,
+      "score_code": 1463.6444224142447,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -727,8 +717,18 @@
       "vendor": "Deepseek",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1444.799128751113,
-      "score_code": 1581.5743225513738,
+      "score_general": 1444.9629236618775,
+      "score_code": 1581.6840848619627,
+      "has_free_api": false,
+      "free_api_providers": []
+    },
+    {
+      "name": "Grok 4.20 Beta 1",
+      "vendor": "Xai",
+      "type": "paid",
+      "url": "https://lmarena.ai",
+      "score_general": 1444.9562468469703,
+      "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -737,8 +737,8 @@
       "vendor": "Moonshot",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1444.4749538941128,
-      "score_code": 1436.4619317849724,
+      "score_general": 1444.4516106035908,
+      "score_code": 1436.3970067318958,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -747,7 +747,7 @@
       "vendor": "Baidu",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1444.2358870016892,
+      "score_general": 1444.1365003717624,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -757,8 +757,8 @@
       "vendor": "Openai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1443.4865423897513,
-      "score_code": 1766.3970925360622,
+      "score_general": 1443.4615871771016,
+      "score_code": 1765.9288206818583,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -767,8 +767,8 @@
       "vendor": "Google",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1443.3636844293956,
-      "score_code": 1371.091844549122,
+      "score_general": 1443.1217836610454,
+      "score_code": 1371.0672261386387,
       "has_free_api": true,
       "free_api_providers": [
         {
@@ -782,8 +782,8 @@
       "vendor": "Thinky",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1443.1004092163523,
-      "score_code": 1414.3594013525308,
+      "score_general": 1442.971932186872,
+      "score_code": 1414.575979267257,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -792,7 +792,17 @@
       "vendor": "Stepfun",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1442.8799689206655,
+      "score_general": 1442.7169187917902,
+      "score_code": null,
+      "has_free_api": false,
+      "free_api_providers": []
+    },
+    {
+      "name": "ERNIE-5.0-Preview (1203)",
+      "vendor": "Baidu",
+      "type": "paid",
+      "url": "https://lmarena.ai",
+      "score_general": 1442.5707957210711,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -802,7 +812,7 @@
       "vendor": "Openai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1442.489222725783,
+      "score_general": 1442.4657793245347,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -812,18 +822,8 @@
       "vendor": "Google",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1442.4819505299579,
-      "score_code": 1384.8939685027813,
-      "has_free_api": false,
-      "free_api_providers": []
-    },
-    {
-      "name": "ERNIE-5.0-Preview (1203)",
-      "vendor": "Baidu",
-      "type": "paid",
-      "url": "https://lmarena.ai",
-      "score_general": 1442.4670069946267,
-      "score_code": null,
+      "score_general": 1442.3056341885426,
+      "score_code": 1384.8437060147253,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -832,8 +832,18 @@
       "vendor": "Anthropic",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1442.0294662137471,
-      "score_code": 1540.1749702718257,
+      "score_general": 1442.0291889111813,
+      "score_code": 1540.1277105266727,
+      "has_free_api": false,
+      "free_api_providers": []
+    },
+    {
+      "name": "MiniMax-M4",
+      "vendor": "Minimax",
+      "type": "paid",
+      "url": "https://lmarena.ai",
+      "score_general": 1441.5831905809355,
+      "score_code": 1731.67595454217,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -842,8 +852,8 @@
       "vendor": "Tencent",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1441.476611016554,
-      "score_code": 1507.5571517740805,
+      "score_general": 1441.318288703781,
+      "score_code": 1507.6143956221672,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -852,8 +862,8 @@
       "vendor": "Zai",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1440.1339446564311,
-      "score_code": 1341.887705076273,
+      "score_general": 1440.086800371987,
+      "score_code": 1341.716100343831,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -862,7 +872,7 @@
       "vendor": "Alibaba",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1439.0728991895742,
+      "score_general": 1439.0679374792267,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -872,8 +882,8 @@
       "vendor": "Anthropic",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1438.287176903746,
-      "score_code": 1385.1043223104473,
+      "score_general": 1438.3617551410657,
+      "score_code": 1384.8626715234882,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -882,7 +892,7 @@
       "vendor": "Openai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1438.184301005295,
+      "score_general": 1438.227280434005,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -892,8 +902,8 @@
       "vendor": "Alibaba",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1437.9931182442604,
-      "score_code": 1590.5461645018186,
+      "score_general": 1437.9257374512936,
+      "score_code": 1590.527355930878,
       "has_free_api": true,
       "free_api_providers": [
         {
@@ -911,8 +921,8 @@
       "vendor": "Alibaba",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1437.4384562702874,
-      "score_code": 1400.2164739777327,
+      "score_general": 1437.361586432292,
+      "score_code": 1400.2883141033844,
       "has_free_api": true,
       "free_api_providers": [
         {
@@ -926,18 +936,8 @@
       "vendor": "Xai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1436.7840871518279,
-      "score_code": 1216.539532676636,
-      "has_free_api": false,
-      "free_api_providers": []
-    },
-    {
-      "name": "MiMo-V2-Pro",
-      "vendor": "Xiaomi",
-      "type": "paid",
-      "url": "https://lmarena.ai",
-      "score_general": 1436.329365081713,
-      "score_code": 1434.5614514154722,
+      "score_general": 1436.6909873383092,
+      "score_code": 1216.4300740428494,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -946,7 +946,7 @@
       "vendor": "Xai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1436.3262339040755,
+      "score_general": 1436.3215254717597,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -956,8 +956,18 @@
       "vendor": "Alibaba",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1436.285597901809,
-      "score_code": 1462.29433948909,
+      "score_general": 1436.2009015724434,
+      "score_code": 1462.3752421834918,
+      "has_free_api": false,
+      "free_api_providers": []
+    },
+    {
+      "name": "MiMo-V2-Pro",
+      "vendor": "Xiaomi",
+      "type": "paid",
+      "url": "https://lmarena.ai",
+      "score_general": 1436.0358360746095,
+      "score_code": 1434.6243341899612,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -966,8 +976,8 @@
       "vendor": "Zai",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1435.6098751601253,
-      "score_code": 1435.6958102495182,
+      "score_general": 1435.5292196405649,
+      "score_code": 1435.6911621965533,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -976,8 +986,8 @@
       "vendor": "Google",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1435.1272149320318,
-      "score_code": 1435.2720037811723,
+      "score_general": 1435.1258405871731,
+      "score_code": 1435.2723395180092,
       "has_free_api": true,
       "free_api_providers": [
         {
@@ -991,8 +1001,8 @@
       "vendor": "Google",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1434.504558968219,
-      "score_code": 1357.4134298239046,
+      "score_general": 1434.682432292475,
+      "score_code": 1357.4288691220381,
       "has_free_api": true,
       "free_api_providers": [
         {
@@ -1006,8 +1016,8 @@
       "vendor": "Anthropic",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1434.1684694396072,
-      "score_code": 1393.69416991163,
+      "score_general": 1434.140401881532,
+      "score_code": 1393.5433390008784,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1016,7 +1026,7 @@
       "vendor": "Deepseek",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1431.979751654144,
+      "score_general": 1431.8396069984265,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -1026,7 +1036,7 @@
       "vendor": "Openai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1431.251180619582,
+      "score_general": 1431.3069247997946,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -1036,7 +1046,7 @@
       "vendor": "Zai",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1430.1152925561103,
+      "score_general": 1430.0872469109904,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -1046,8 +1056,8 @@
       "vendor": "Xai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1429.8254567205813,
-      "score_code": 1618.427115812965,
+      "score_general": 1429.6980066142478,
+      "score_code": 1618.7664864212084,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1056,7 +1066,7 @@
       "vendor": "Baidu",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1429.468530371019,
+      "score_general": 1429.3936841281302,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -1066,8 +1076,8 @@
       "vendor": "Mistral",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1428.7125068419807,
-      "score_code": 1233.9430432808094,
+      "score_general": 1428.6233555266163,
+      "score_code": 1233.732811406756,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1076,7 +1086,7 @@
       "vendor": "Openai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1428.4682297167772,
+      "score_general": 1428.3504155096425,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -1086,8 +1096,8 @@
       "vendor": "Xiaomi",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1428.1522529103938,
-      "score_code": 1438.2259550843528,
+      "score_general": 1427.996446720926,
+      "score_code": 1438.1691575237041,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1096,7 +1106,7 @@
       "vendor": "Deepseek",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1427.6668327546533,
+      "score_general": 1427.688010437897,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -1106,18 +1116,8 @@
       "vendor": "Meituan",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1426.41854337733,
+      "score_general": 1426.3422401916764,
       "score_code": null,
-      "has_free_api": false,
-      "free_api_providers": []
-    },
-    {
-      "name": "GPT-6.1 Terra (Max)",
-      "vendor": "Openai",
-      "type": "paid",
-      "url": "https://lmarena.ai",
-      "score_general": 1425.6623244634243,
-      "score_code": 1694.4022359753453,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1126,7 +1126,7 @@
       "vendor": "Xai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1425.5232946867702,
+      "score_general": 1425.5782237765388,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -1136,7 +1136,37 @@
       "vendor": "Deepseek",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1425.2630226925503,
+      "score_general": 1425.245782010918,
+      "score_code": null,
+      "has_free_api": false,
+      "free_api_providers": []
+    },
+    {
+      "name": "GPT-6.1 Terra (Max)",
+      "vendor": "Openai",
+      "type": "paid",
+      "url": "https://lmarena.ai",
+      "score_general": 1424.7467648261031,
+      "score_code": 1693.8869793336944,
+      "has_free_api": false,
+      "free_api_providers": []
+    },
+    {
+      "name": "DeepSeek-V3.2",
+      "vendor": "Deepseek",
+      "type": "free",
+      "url": "https://lmarena.ai",
+      "score_general": 1424.6679484286842,
+      "score_code": 1325.8731926934797,
+      "has_free_api": false,
+      "free_api_providers": []
+    },
+    {
+      "name": "Mistral Medium 3.1 (2508)",
+      "vendor": "Mistral",
+      "type": "paid",
+      "url": "https://lmarena.ai",
+      "score_general": 1424.6230458992695,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -1146,28 +1176,8 @@
       "vendor": "Deepseek",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1424.95801651264,
-      "score_code": 1430.9774756975103,
-      "has_free_api": false,
-      "free_api_providers": []
-    },
-    {
-      "name": "DeepSeek-V3.2",
-      "vendor": "Deepseek",
-      "type": "free",
-      "url": "https://lmarena.ai",
-      "score_general": 1424.7125402646857,
-      "score_code": 1325.8422995744131,
-      "has_free_api": false,
-      "free_api_providers": []
-    },
-    {
-      "name": "Mistral Medium 3.1 (2508)",
-      "vendor": "Mistral",
-      "type": "paid",
-      "url": "https://lmarena.ai",
-      "score_general": 1424.5178324471276,
-      "score_code": null,
+      "score_general": 1424.609169928794,
+      "score_code": 1430.8780210551822,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1176,8 +1186,18 @@
       "vendor": "Minimax",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1424.2443595251298,
-      "score_code": 1484.3208308540798,
+      "score_general": 1423.9867793757953,
+      "score_code": 1484.1641429988617,
+      "has_free_api": false,
+      "free_api_providers": []
+    },
+    {
+      "name": "Beam 1.0 501B A23B",
+      "vendor": "Reflection",
+      "type": "free",
+      "url": "https://lmarena.ai",
+      "score_general": 1422.792223755338,
+      "score_code": 1437.819584410788,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1186,7 +1206,7 @@
       "vendor": "Xiaomi",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1422.5535410027844,
+      "score_general": 1422.4937682988057,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -1196,7 +1216,7 @@
       "vendor": "Meituan",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1422.506695602508,
+      "score_general": 1422.2923191724767,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -1206,8 +1226,8 @@
       "vendor": "Openai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1422.3095160762514,
-      "score_code": 1342.8093025670241,
+      "score_general": 1422.1926456714486,
+      "score_code": 1342.711400344232,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1216,18 +1236,8 @@
       "vendor": "Deepseek",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1422.1548199400067,
-      "score_code": 1272.008569098629,
-      "has_free_api": false,
-      "free_api_providers": []
-    },
-    {
-      "name": "Beam 1.0 501B A23B",
-      "vendor": "Reflection",
-      "type": "free",
-      "url": "https://lmarena.ai",
-      "score_general": 1421.79642141505,
-      "score_code": 1437.9159227982902,
+      "score_general": 1422.018215246626,
+      "score_code": 1271.7224433923493,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1236,8 +1246,8 @@
       "vendor": "Mistral",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1420.6259034078923,
-      "score_code": 1263.2007729028,
+      "score_general": 1420.4699980821174,
+      "score_code": 1263.4728660936175,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1246,8 +1256,18 @@
       "vendor": "Moonshot",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1420.3576253511167,
-      "score_code": 1405.4215834144443,
+      "score_general": 1420.2390285242818,
+      "score_code": 1405.3572805447948,
+      "has_free_api": false,
+      "free_api_providers": []
+    },
+    {
+      "name": "DeepSeek-V3.2 (Thinking)",
+      "vendor": "Deepseek",
+      "type": "free",
+      "url": "https://lmarena.ai",
+      "score_general": 1420.110141491241,
+      "score_code": 1362.3358045819155,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1256,7 +1276,7 @@
       "vendor": "Alibaba",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1420.0970335388827,
+      "score_general": 1420.0862938061396,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -1266,18 +1286,8 @@
       "vendor": "Deepseek",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1420.0842739210411,
+      "score_general": 1419.9699238199682,
       "score_code": null,
-      "has_free_api": false,
-      "free_api_providers": []
-    },
-    {
-      "name": "DeepSeek-V3.2 (Thinking)",
-      "vendor": "Deepseek",
-      "type": "free",
-      "url": "https://lmarena.ai",
-      "score_general": 1420.0840775597696,
-      "score_code": 1362.0741475916643,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1286,7 +1296,7 @@
       "vendor": "Openai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1419.3953769596399,
+      "score_general": 1419.532426393274,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -1296,7 +1306,7 @@
       "vendor": "Amazon",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1419.3777379094931,
+      "score_general": 1419.2855296022549,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -1306,7 +1316,7 @@
       "vendor": "Anthropic",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1419.317206466524,
+      "score_general": 1419.2092957949917,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -1316,7 +1326,7 @@
       "vendor": "Alibaba",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1419.1053604874912,
+      "score_general": 1419.0447360024186,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -1326,7 +1336,7 @@
       "vendor": "Deepseek",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1418.8304760724657,
+      "score_general": 1418.6091128869152,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -1336,8 +1346,8 @@
       "vendor": "Anthropic",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1418.4558854636357,
-      "score_code": 1390.8839711363048,
+      "score_general": 1418.4262178154768,
+      "score_code": 1390.9895384958493,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1346,8 +1356,8 @@
       "vendor": "Alibaba",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1417.7193095187597,
-      "score_code": 1360.4094050244846,
+      "score_general": 1417.6316103474746,
+      "score_code": 1360.4713149964296,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1356,7 +1366,7 @@
       "vendor": "Openai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1417.374249173246,
+      "score_general": 1417.4049072221214,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -1366,17 +1376,7 @@
       "vendor": "Alibaba",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1417.3299515193885,
-      "score_code": null,
-      "has_free_api": false,
-      "free_api_providers": []
-    },
-    {
-      "name": "DeepSeek-V3.1-Terminus",
-      "vendor": "Deepseek",
-      "type": "free",
-      "url": "https://lmarena.ai",
-      "score_general": 1416.9517563200936,
+      "score_general": 1417.3812375994194,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -1386,7 +1386,7 @@
       "vendor": "Deepseek",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1416.7783121923642,
+      "score_general": 1416.784869975961,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -1396,7 +1396,17 @@
       "vendor": "Google",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1416.719477149735,
+      "score_general": 1416.7279943484396,
+      "score_code": null,
+      "has_free_api": false,
+      "free_api_providers": []
+    },
+    {
+      "name": "DeepSeek-V3.1-Terminus",
+      "vendor": "Deepseek",
+      "type": "free",
+      "url": "https://lmarena.ai",
+      "score_general": 1416.719734119355,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -1406,7 +1416,7 @@
       "vendor": "Openai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1416.4573975107405,
+      "score_general": 1416.4228565365938,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -1416,8 +1426,8 @@
       "vendor": "Google",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1416.084088199694,
-      "score_code": 1256.3378760689486,
+      "score_general": 1415.9639449299043,
+      "score_code": 1256.3521584919804,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1426,7 +1436,7 @@
       "vendor": "Alibaba",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1415.466463108104,
+      "score_general": 1415.5029561186088,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -1436,8 +1446,8 @@
       "vendor": "Mistral",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1415.209892513887,
-      "score_code": 1569.052720571031,
+      "score_general": 1414.9483755221331,
+      "score_code": 1571.5136640767842,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1446,7 +1456,7 @@
       "vendor": "Amazon",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1414.6393333910087,
+      "score_general": 1414.692384098059,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -1456,18 +1466,8 @@
       "vendor": "Moonshot",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1414.37692174142,
-      "score_code": 1322.0226820289688,
-      "has_free_api": false,
-      "free_api_providers": []
-    },
-    {
-      "name": "GPT-6.2 Sol (Max)",
-      "vendor": "Openai",
-      "type": "paid",
-      "url": "https://lmarena.ai",
-      "score_general": 1414.3063703376595,
-      "score_code": 1755.7421031171048,
+      "score_general": 1414.3073353925665,
+      "score_code": 1322.1174402199092,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1476,8 +1476,18 @@
       "vendor": "Thinky",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1414.0981870524395,
-      "score_code": 1407.2871458079703,
+      "score_general": 1414.255524562227,
+      "score_code": 1407.4168435646366,
+      "has_free_api": false,
+      "free_api_providers": []
+    },
+    {
+      "name": "GPT-6.2 Sol (Max)",
+      "vendor": "Openai",
+      "type": "paid",
+      "url": "https://lmarena.ai",
+      "score_general": 1413.4292517535382,
+      "score_code": 1755.6335826872755,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1486,7 +1496,7 @@
       "vendor": "Alibaba",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1413.0113506450891,
+      "score_general": 1412.884644449151,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -1496,8 +1506,8 @@
       "vendor": "Openai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1412.0995158228682,
-      "score_code": 1418.9739559063164,
+      "score_general": 1412.1061640710304,
+      "score_code": 1419.1094788361142,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1506,8 +1516,8 @@
       "vendor": "Openai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1411.9484681260108,
-      "score_code": 1397.948484677955,
+      "score_general": 1411.863958133009,
+      "score_code": 1398.0385443504092,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1516,7 +1526,7 @@
       "vendor": "Xai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1411.4039449561253,
+      "score_general": 1411.4047496317612,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -1526,8 +1536,8 @@
       "vendor": "Xiaomi",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1411.127152233968,
-      "score_code": 1332.1376485802878,
+      "score_general": 1411.1500274302766,
+      "score_code": 1332.332626354325,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1536,7 +1546,7 @@
       "vendor": "Openai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1409.7793666093899,
+      "score_general": 1409.7712581055866,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -1546,8 +1556,8 @@
       "vendor": "Alibaba",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1409.0397538659035,
-      "score_code": 1357.7118248274196,
+      "score_general": 1409.0498319249127,
+      "score_code": 1357.7559833388118,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1556,8 +1566,8 @@
       "vendor": "Xai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1408.4345506094785,
-      "score_code": 1241.781535127816,
+      "score_general": 1408.39462321467,
+      "score_code": 1241.5324834348658,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1566,8 +1576,8 @@
       "vendor": "Nvidia",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1408.1973629457098,
-      "score_code": 1406.3931373237278,
+      "score_general": 1407.8150782386374,
+      "score_code": 1407.1226417335693,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1576,27 +1586,7 @@
       "vendor": "Xai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1406.7538715421263,
-      "score_code": null,
-      "has_free_api": false,
-      "free_api_providers": []
-    },
-    {
-      "name": "GPT-5 (High)",
-      "vendor": "Openai",
-      "type": "paid",
-      "url": "https://lmarena.ai",
-      "score_general": 1406.5150617908498,
-      "score_code": null,
-      "has_free_api": false,
-      "free_api_providers": []
-    },
-    {
-      "name": "Gemini 2.5 Flash Preview (09-2025)",
-      "vendor": "Google",
-      "type": "paid",
-      "url": "https://lmarena.ai",
-      "score_general": 1406.4735483902862,
+      "score_general": 1406.732931977167,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -1606,7 +1596,27 @@
       "vendor": "Tencent",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1406.2845984706041,
+      "score_general": 1406.4503725791515,
+      "score_code": null,
+      "has_free_api": false,
+      "free_api_providers": []
+    },
+    {
+      "name": "GPT-5 (High)",
+      "vendor": "Openai",
+      "type": "paid",
+      "url": "https://lmarena.ai",
+      "score_general": 1406.4407578771293,
+      "score_code": null,
+      "has_free_api": false,
+      "free_api_providers": []
+    },
+    {
+      "name": "Gemini 2.5 Flash Preview (09-2025)",
+      "vendor": "Google",
+      "type": "paid",
+      "url": "https://lmarena.ai",
+      "score_general": 1406.4005336106693,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -1616,8 +1626,8 @@
       "vendor": "Minimax",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1404.5458233045629,
-      "score_code": 1398.3810430838585,
+      "score_general": 1404.4367959210726,
+      "score_code": 1398.335497651458,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1626,18 +1636,8 @@
       "vendor": "Openai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1404.0325083805142,
-      "score_code": 1780.198355122422,
-      "has_free_api": false,
-      "free_api_providers": []
-    },
-    {
-      "name": "Mistral 5 Flash (max)",
-      "vendor": "Mistral",
-      "type": "free",
-      "url": "https://lmarena.ai",
-      "score_general": 1403.3853222109913,
-      "score_code": 1656.4399073858835,
+      "score_general": 1403.5731954113107,
+      "score_code": 1779.3733024266694,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1646,7 +1646,7 @@
       "vendor": "Openai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1403.3048048227367,
+      "score_general": 1403.3478512722431,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -1656,7 +1656,37 @@
       "vendor": "Stepfun",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1402.4513825004396,
+      "score_general": 1402.446989510775,
+      "score_code": null,
+      "has_free_api": false,
+      "free_api_providers": []
+    },
+    {
+      "name": "Mistral 5 Flash (max)",
+      "vendor": "Mistral",
+      "type": "free",
+      "url": "https://lmarena.ai",
+      "score_general": 1401.4136572696993,
+      "score_code": 1656.6894222302462,
+      "has_free_api": false,
+      "free_api_providers": []
+    },
+    {
+      "name": "Hy3 preview",
+      "vendor": "Tencent",
+      "type": "free",
+      "url": "https://lmarena.ai",
+      "score_general": 1401.2546837974705,
+      "score_code": 1357.9443568658153,
+      "has_free_api": false,
+      "free_api_providers": []
+    },
+    {
+      "name": "Hunyuan T1 (20250711)",
+      "vendor": "Tencent",
+      "type": "paid",
+      "url": "https://lmarena.ai",
+      "score_general": 1400.9232654323955,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -1666,28 +1696,8 @@
       "vendor": "Thinky",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1402.0634387028472,
-      "score_code": 1639.2731649103457,
-      "has_free_api": false,
-      "free_api_providers": []
-    },
-    {
-      "name": "Hy3 preview",
-      "vendor": "Tencent",
-      "type": "free",
-      "url": "https://lmarena.ai",
-      "score_general": 1401.1855227615335,
-      "score_code": 1357.7090009317276,
-      "has_free_api": false,
-      "free_api_providers": []
-    },
-    {
-      "name": "Hunyuan T1 (20250711)",
-      "vendor": "Tencent",
-      "type": "paid",
-      "url": "https://lmarena.ai",
-      "score_general": 1400.8654785759957,
-      "score_code": null,
+      "score_general": 1400.7731240830467,
+      "score_code": 1638.6564128583982,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1696,18 +1706,8 @@
       "vendor": "Alibaba",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1400.617410557868,
+      "score_general": 1400.3394243203575,
       "score_code": null,
-      "has_free_api": false,
-      "free_api_providers": []
-    },
-    {
-      "name": "GPT-6 Sol (Max)",
-      "vendor": "Openai",
-      "type": "paid",
-      "url": "https://lmarena.ai",
-      "score_general": 1399.6792948106186,
-      "score_code": 1673.0915537990504,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1716,8 +1716,18 @@
       "vendor": "Anthropic",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1399.6358597264125,
-      "score_code": 1595.1272721898945,
+      "score_general": 1400.273110038273,
+      "score_code": 1594.8427034348688,
+      "has_free_api": false,
+      "free_api_providers": []
+    },
+    {
+      "name": "GPT-6 Sol (Max)",
+      "vendor": "Openai",
+      "type": "paid",
+      "url": "https://lmarena.ai",
+      "score_general": 1399.4186151559115,
+      "score_code": 1673.7731441845135,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1726,8 +1736,8 @@
       "vendor": "Xai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1399.4755882956333,
-      "score_code": 1158.9582035238882,
+      "score_general": 1399.3744591563513,
+      "score_code": 1158.6162303190295,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1736,8 +1746,8 @@
       "vendor": "Xai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1398.0839598390446,
-      "score_code": 1639.265516598718,
+      "score_general": 1399.0992371250118,
+      "score_code": 1640.7429089914972,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1746,8 +1756,8 @@
       "vendor": "Alibaba",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1397.5187017876963,
-      "score_code": 1242.4318552953719,
+      "score_general": 1397.4668430783695,
+      "score_code": 1242.4297510910246,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1756,8 +1766,8 @@
       "vendor": "Xai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1396.9714206627248,
-      "score_code": 1357.5984759680011,
+      "score_general": 1396.8600145477449,
+      "score_code": 1357.5178468959941,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1766,8 +1776,8 @@
       "vendor": "Anthropic",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1396.543528367169,
-      "score_code": 1330.142448243464,
+      "score_general": 1396.5273216270866,
+      "score_code": 1330.0903597025508,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1776,8 +1786,8 @@
       "vendor": "Alibaba",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1394.9271714965923,
-      "score_code": 1252.6539556170983,
+      "score_general": 1394.7572956391568,
+      "score_code": 1252.637706620469,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1786,8 +1796,8 @@
       "vendor": "Xiaomi",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1394.8271159501537,
-      "score_code": 1291.3518608758425,
+      "score_general": 1394.6959406196152,
+      "score_code": 1291.2789852775359,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1796,7 +1806,7 @@
       "vendor": "Amazon",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1394.452765584471,
+      "score_general": 1394.2354829805863,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -1806,7 +1816,7 @@
       "vendor": "Amazon",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1393.937745978481,
+      "score_general": 1393.9663971844957,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -1816,7 +1826,7 @@
       "vendor": "Alibaba",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1393.5756279682182,
+      "score_general": 1393.4662540973368,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -1826,8 +1836,8 @@
       "vendor": "Minimax",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1392.0908355151325,
-      "score_code": 1384.0970433578536,
+      "score_general": 1392.085839663056,
+      "score_code": 1384.0522194872074,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1836,8 +1846,8 @@
       "vendor": "Meta",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1389.5509435216584,
-      "score_code": 1351.8905422805042,
+      "score_general": 1389.7944192783789,
+      "score_code": 1351.9106940727488,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1846,7 +1856,7 @@
       "vendor": "Openai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1389.2303802415302,
+      "score_general": 1389.1091116533923,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -1856,8 +1866,8 @@
       "vendor": "Openai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1388.7123690542373,
-      "score_code": 1580.6938986445916,
+      "score_general": 1388.1528042502955,
+      "score_code": 1580.6903583814847,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1866,18 +1876,8 @@
       "vendor": "Upstage",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1387.985609224719,
-      "score_code": 1369.5502471480656,
-      "has_free_api": false,
-      "free_api_providers": []
-    },
-    {
-      "name": "GLM-4.5-Air",
-      "vendor": "Zai",
-      "type": "free",
-      "url": "https://lmarena.ai",
-      "score_general": 1383.680468507331,
-      "score_code": null,
+      "score_general": 1387.7404422516547,
+      "score_code": 1369.8188779392353,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -1886,7 +1886,17 @@
       "vendor": "Alibaba",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1383.6402265109245,
+      "score_general": 1383.6499662416727,
+      "score_code": null,
+      "has_free_api": false,
+      "free_api_providers": []
+    },
+    {
+      "name": "GLM-4.5-Air",
+      "vendor": "Zai",
+      "type": "free",
+      "url": "https://lmarena.ai",
+      "score_general": 1383.6001500729813,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -1896,7 +1906,7 @@
       "vendor": "Openai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1382.908717420124,
+      "score_general": 1382.9858968994454,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -1906,7 +1916,7 @@
       "vendor": "Moonshot",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1379.88114674995,
+      "score_general": 1379.567991378173,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -1916,7 +1926,7 @@
       "vendor": "Google",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1379.2496053835494,
+      "score_general": 1379.1879749782936,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -1926,7 +1936,7 @@
       "vendor": "Nvidia",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1377.3988407953993,
+      "score_general": 1377.3221103503975,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -1936,7 +1946,7 @@
       "vendor": "Tencent",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1377.1858552661217,
+      "score_general": 1377.1946445900264,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -1946,7 +1956,7 @@
       "vendor": "Anthropic",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1376.9403535673844,
+      "score_general": 1376.8376836523453,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -1956,7 +1966,7 @@
       "vendor": "Zai",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1376.1768010227106,
+      "score_general": 1376.079457971804,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -1966,7 +1976,7 @@
       "vendor": "Deepseek",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1374.500242367754,
+      "score_general": 1374.491680342513,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -1976,7 +1986,7 @@
       "vendor": "Openai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1373.5225145743534,
+      "score_general": 1373.5120627812685,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -1986,7 +1996,7 @@
       "vendor": "Deepseek",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1372.680824186922,
+      "score_general": 1372.7063239716636,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -1996,7 +2006,7 @@
       "vendor": "Openai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1371.990480434774,
+      "score_general": 1372.0080844245483,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2006,7 +2016,7 @@
       "vendor": "Moonshot",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1371.1493829552503,
+      "score_general": 1371.2052180821813,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2016,7 +2026,7 @@
       "vendor": "Mistral",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1370.2520155427808,
+      "score_general": 1370.1354676056467,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2026,7 +2036,7 @@
       "vendor": "Xai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1369.611358735834,
+      "score_general": 1369.4986878465388,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2036,7 +2046,7 @@
       "vendor": "Google",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1369.347130808929,
+      "score_general": 1369.3582683864556,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2046,7 +2056,7 @@
       "vendor": "Alibaba",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1368.5530238105946,
+      "score_general": 1368.5437891403799,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2056,7 +2066,7 @@
       "vendor": "Alibaba",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1366.640899561694,
+      "score_general": 1366.6844614238971,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2066,7 +2076,7 @@
       "vendor": "Alibaba",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1366.356105960002,
+      "score_general": 1366.3367474927252,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2076,7 +2086,7 @@
       "vendor": "Anthropic",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1365.9315990514476,
+      "score_general": 1365.9824197680257,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2086,7 +2096,7 @@
       "vendor": "Openai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1365.8237113701987,
+      "score_general": 1365.8568207398189,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2096,7 +2106,7 @@
       "vendor": "OpenAI",
       "type": "free",
       "url": "https://openai.com/",
-      "score_general": 1365.580890609414,
+      "score_general": 1365.5906144376188,
       "score_code": null,
       "has_free_api": true,
       "free_api_providers": [
@@ -2111,7 +2121,7 @@
       "vendor": "Xai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1364.4521886222396,
+      "score_general": 1364.5268625592357,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2121,18 +2131,8 @@
       "vendor": "Amazon",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1364.13430636855,
+      "score_general": 1364.2699950589677,
       "score_code": null,
-      "has_free_api": false,
-      "free_api_providers": []
-    },
-    {
-      "name": "Mistral 5 Nano (max)",
-      "vendor": "Mistral",
-      "type": "free",
-      "url": "https://lmarena.ai",
-      "score_general": 1364.064223040831,
-      "score_code": 1605.604922061129,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -2141,7 +2141,7 @@
       "vendor": "Amazon",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1361.8470441895106,
+      "score_general": 1361.8196745636649,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2151,7 +2151,7 @@
       "vendor": "Ant-Group",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1361.1337559456867,
+      "score_general": 1361.0024188026173,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2161,8 +2161,18 @@
       "vendor": "Ibm",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1360.6031700701842,
+      "score_general": 1360.3838395360822,
       "score_code": null,
+      "has_free_api": false,
+      "free_api_providers": []
+    },
+    {
+      "name": "Mistral 5 Nano (max)",
+      "vendor": "Mistral",
+      "type": "free",
+      "url": "https://lmarena.ai",
+      "score_general": 1360.1181968251049,
+      "score_code": 1607.0528508998214,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -2171,8 +2181,8 @@
       "vendor": "Minimax",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1359.1965029813305,
-      "score_code": 1386.2746011851516,
+      "score_general": 1359.0860513859734,
+      "score_code": 1386.215232761696,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -2181,7 +2191,7 @@
       "vendor": "Google",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1357.8221166258697,
+      "score_general": 1357.881696450352,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2191,8 +2201,8 @@
       "vendor": "Alibaba",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1356.398124854614,
-      "score_code": 1274.3253862929723,
+      "score_general": 1356.4994969743784,
+      "score_code": 1274.4225946110578,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -2201,7 +2211,7 @@
       "vendor": "Unknown",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1356.393199103511,
+      "score_general": 1356.289020683276,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2211,8 +2221,8 @@
       "vendor": "Inception-Ai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1354.4382090926345,
-      "score_code": 1168.944403850561,
+      "score_general": 1354.397880350429,
+      "score_code": 1168.9327465173992,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -2221,7 +2231,7 @@
       "vendor": "Google",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1354.2467250245613,
+      "score_general": 1354.2272361775047,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2231,7 +2241,7 @@
       "vendor": "Openai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1353.1200952519707,
+      "score_general": 1353.1058071151376,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2241,7 +2251,7 @@
       "vendor": "OpenAI",
       "type": "paid",
       "url": "https://openai.com/",
-      "score_general": 1352.7713064526454,
+      "score_general": 1352.8062767213687,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2251,7 +2261,7 @@
       "vendor": "Anthropic",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1350.9661627150072,
+      "score_general": 1351.1195553667117,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2261,7 +2271,7 @@
       "vendor": "Zai",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1350.8292748103406,
+      "score_general": 1350.8365131095948,
       "score_code": null,
       "has_free_api": true,
       "free_api_providers": [
@@ -2276,7 +2286,7 @@
       "vendor": "Stepfun",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1350.1577310570483,
+      "score_general": 1350.0734301142347,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2286,7 +2296,7 @@
       "vendor": "Nvidia",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1348.0092509583303,
+      "score_general": 1348.2454616890586,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2296,8 +2306,8 @@
       "vendor": "Thinky",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1347.1648532760644,
-      "score_code": 1559.4506005972917,
+      "score_general": 1346.747050379252,
+      "score_code": 1559.3688563265973,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -2306,7 +2316,7 @@
       "vendor": "Minimax",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1342.6292776444834,
+      "score_general": 1342.51728128746,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2316,18 +2326,8 @@
       "vendor": "Openai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1340.5197600485103,
+      "score_general": 1340.5733619376397,
       "score_code": null,
-      "has_free_api": false,
-      "free_api_providers": []
-    },
-    {
-      "name": "Trinity Large Thinking",
-      "vendor": "Unknown",
-      "type": "free",
-      "url": "https://lmarena.ai",
-      "score_general": 1340.185717845581,
-      "score_code": 1236.7347432356664,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -2336,7 +2336,7 @@
       "vendor": "Alibaba",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1340.0766457055674,
+      "score_general": 1340.083285405165,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2346,8 +2346,18 @@
       "vendor": "Minimax",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1339.9808466073828,
-      "score_code": 1298.9569910143427,
+      "score_general": 1340.0342696613714,
+      "score_code": 1298.7642797367644,
+      "has_free_api": false,
+      "free_api_providers": []
+    },
+    {
+      "name": "Trinity Large Thinking",
+      "vendor": "Unknown",
+      "type": "free",
+      "url": "https://lmarena.ai",
+      "score_general": 1340.0320724845164,
+      "score_code": 1236.4374719450523,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -2356,7 +2366,7 @@
       "vendor": "Anthropic",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1339.1087269809136,
+      "score_general": 1339.2204818698647,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2366,7 +2376,7 @@
       "vendor": "Unknown",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1339.0827051353988,
+      "score_general": 1339.0760615918762,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2376,7 +2386,7 @@
       "vendor": "Nvidia",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1338.4984501080748,
+      "score_general": 1338.5418212738887,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2386,7 +2396,7 @@
       "vendor": "Mistral",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1338.4495389255587,
+      "score_general": 1338.5159493930832,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2396,7 +2406,7 @@
       "vendor": "Openai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1336.5836493566012,
+      "score_general": 1336.6145833470766,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2406,7 +2416,7 @@
       "vendor": "Stepfun",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1335.5911890138868,
+      "score_general": 1335.6550313726066,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2416,7 +2426,7 @@
       "vendor": "Google",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1334.2095525525997,
+      "score_general": 1334.220096956083,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2426,17 +2436,7 @@
       "vendor": "Ant-Group",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1333.6138243559603,
-      "score_code": null,
-      "has_free_api": false,
-      "free_api_providers": []
-    },
-    {
-      "name": "GLM-4.5V",
-      "vendor": "Zai",
-      "type": "free",
-      "url": "https://lmarena.ai",
-      "score_general": 1332.6691231106188,
+      "score_general": 1333.517256323405,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2446,7 +2446,17 @@
       "vendor": "Deepseek",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1332.5006262310444,
+      "score_general": 1332.535809213694,
+      "score_code": null,
+      "has_free_api": false,
+      "free_api_providers": []
+    },
+    {
+      "name": "GLM-4.5V",
+      "vendor": "Zai",
+      "type": "free",
+      "url": "https://lmarena.ai",
+      "score_general": 1332.257396115761,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2456,7 +2466,7 @@
       "vendor": "Cohere",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1331.0917585336024,
+      "score_general": 1331.1004937928665,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2466,7 +2476,7 @@
       "vendor": "Zai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1330.8354811980712,
+      "score_general": 1330.869173255393,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2476,7 +2486,7 @@
       "vendor": "Google",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1329.5724394635165,
+      "score_general": 1329.5980603437238,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2486,7 +2496,7 @@
       "vendor": "Nvidia",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1329.325911083179,
+      "score_general": 1329.3971609467358,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2496,7 +2506,7 @@
       "vendor": "Alibaba",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1328.916093165323,
+      "score_general": 1329.0169498615223,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2506,7 +2516,7 @@
       "vendor": "Alibaba",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1326.420293361822,
+      "score_general": 1326.4536022023858,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2516,7 +2526,7 @@
       "vendor": "Stepfun",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1320.9017162331695,
+      "score_general": 1320.9379139473717,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2526,17 +2536,7 @@
       "vendor": "Openai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1320.1622711032878,
-      "score_code": null,
-      "has_free_api": false,
-      "free_api_providers": []
-    },
-    {
-      "name": "Granite 4.2 8B",
-      "vendor": "Ibm",
-      "type": "free",
-      "url": "https://lmarena.ai",
-      "score_general": 1319.9168958639307,
+      "score_general": 1320.1579120783642,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2546,7 +2546,17 @@
       "vendor": "Tencent",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1319.7489877079909,
+      "score_general": 1319.7832499318229,
+      "score_code": null,
+      "has_free_api": false,
+      "free_api_providers": []
+    },
+    {
+      "name": "Granite 4.2 8B",
+      "vendor": "Ibm",
+      "type": "free",
+      "url": "https://lmarena.ai",
+      "score_general": 1319.765836965607,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2556,7 +2566,7 @@
       "vendor": "OpenAI",
       "type": "paid",
       "url": "https://openai.com/",
-      "score_general": 1319.6357638706731,
+      "score_general": 1319.6586245454391,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2566,7 +2576,7 @@
       "vendor": "Nvidia",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1319.5283594530626,
+      "score_general": 1319.5453419908372,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2576,7 +2586,7 @@
       "vendor": "Google",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1319.13513839418,
+      "score_general": 1319.1699478906144,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2586,7 +2596,7 @@
       "vendor": "OpenAI",
       "type": "paid",
       "url": "https://openai.com/",
-      "score_general": 1317.0771813238914,
+      "score_general": 1317.111684832279,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2596,7 +2606,7 @@
       "vendor": "Alibaba",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1316.8771200963033,
+      "score_general": 1316.7740775455634,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2606,17 +2616,7 @@
       "vendor": "Anthropic",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1314.3457625424073,
-      "score_code": null,
-      "has_free_api": false,
-      "free_api_providers": []
-    },
-    {
-      "name": "Hunyuan Turbo (0110)",
-      "vendor": "Tencent",
-      "type": "paid",
-      "url": "https://lmarena.ai",
-      "score_general": 1311.4371194660457,
+      "score_general": 1314.4488784869,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2626,7 +2626,17 @@
       "vendor": "Allenai",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1311.388472925538,
+      "score_general": 1311.493196473829,
+      "score_code": null,
+      "has_free_api": false,
+      "free_api_providers": []
+    },
+    {
+      "name": "Hunyuan Turbo (0110)",
+      "vendor": "Tencent",
+      "type": "paid",
+      "url": "https://lmarena.ai",
+      "score_general": 1311.4721042818426,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2636,7 +2646,7 @@
       "vendor": "Nvidia",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1308.386681270907,
+      "score_general": 1308.422631843298,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2646,7 +2656,7 @@
       "vendor": "Google",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1305.6735163201556,
+      "score_general": 1305.6040136341358,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2656,7 +2666,7 @@
       "vendor": "Xai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1304.5745990699359,
+      "score_general": 1304.609529977602,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2666,7 +2676,7 @@
       "vendor": "Unknown",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1301.5320446294133,
+      "score_general": 1301.5663048033844,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2676,7 +2686,7 @@
       "vendor": "Openai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1300.4348787280317,
+      "score_general": 1300.4696916124078,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2686,7 +2696,7 @@
       "vendor": "Allenai",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1299.227596147358,
+      "score_general": 1299.3493534840877,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2696,7 +2706,7 @@
       "vendor": "Anthropic",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1299.2244508321783,
+      "score_general": 1299.2283048224538,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2706,7 +2716,7 @@
       "vendor": "Alibaba",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1299.1490699473304,
+      "score_general": 1299.1840539994903,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2716,7 +2726,7 @@
       "vendor": "Anthropic",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1297.8165808868532,
+      "score_general": 1297.8380499491223,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2726,7 +2736,7 @@
       "vendor": "Deepseek",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1293.923909278842,
+      "score_general": 1293.9599031622574,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2736,7 +2746,7 @@
       "vendor": "Ibm",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1293.2130906492384,
+      "score_general": 1293.4885612907428,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2746,7 +2756,7 @@
       "vendor": "Unknown",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1291.462598371493,
+      "score_general": 1291.4972497658491,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2756,8 +2766,8 @@
       "vendor": "Ibm",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1290.979160163692,
-      "score_code": 1192.268263339265,
+      "score_general": 1290.9787978430893,
+      "score_code": 1191.8303243117202,
       "has_free_api": false,
       "free_api_providers": []
     },
@@ -2766,7 +2776,7 @@
       "vendor": "Google",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1290.7925945175887,
+      "score_general": 1290.804278921179,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2776,7 +2786,7 @@
       "vendor": "Zai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1289.6536440002424,
+      "score_general": 1289.6879257909368,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2786,7 +2796,7 @@
       "vendor": "Tencent",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1287.9662516433461,
+      "score_general": 1287.9994397915045,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2796,7 +2806,7 @@
       "vendor": "OpenAI",
       "type": "free",
       "url": "https://openai.com/",
-      "score_general": 1287.6166131645966,
+      "score_general": 1287.76738508444,
       "score_code": null,
       "has_free_api": true,
       "free_api_providers": [
@@ -2815,17 +2825,7 @@
       "vendor": "Meta",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1287.267630983625,
-      "score_code": null,
-      "has_free_api": false,
-      "free_api_providers": []
-    },
-    {
-      "name": "Gemini 1.5 Flash (002)",
-      "vendor": "Google",
-      "type": "paid",
-      "url": "https://lmarena.ai",
-      "score_general": 1286.6553449808405,
+      "score_general": 1287.3614162953031,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2835,7 +2835,17 @@
       "vendor": "Allenai",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1286.4572561831937,
+      "score_general": 1286.8152188440367,
+      "score_code": null,
+      "has_free_api": false,
+      "free_api_providers": []
+    },
+    {
+      "name": "Gemini 1.5 Flash (002)",
+      "vendor": "Google",
+      "type": "paid",
+      "url": "https://lmarena.ai",
+      "score_general": 1286.689890293004,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2845,7 +2855,7 @@
       "vendor": "Openai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1286.3774521116782,
+      "score_general": 1286.4112075951416,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2855,7 +2865,7 @@
       "vendor": "Openai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1284.7877835128543,
+      "score_general": 1284.8004925806626,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2865,7 +2875,7 @@
       "vendor": "Meta",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1283.6898211709406,
+      "score_general": 1283.723397645562,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2875,7 +2885,7 @@
       "vendor": "Nvidia",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1282.6538131284808,
+      "score_general": 1282.6880128609232,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2885,17 +2895,7 @@
       "vendor": "Openai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1282.54063685559,
-      "score_code": null,
-      "has_free_api": false,
-      "free_api_providers": []
-    },
-    {
-      "name": "Mercury",
-      "vendor": "Inception-Ai",
-      "type": "paid",
-      "url": "https://lmarena.ai",
-      "score_general": 1281.9590435477544,
+      "score_general": 1282.575531915251,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2905,7 +2905,7 @@
       "vendor": "Alibaba",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1281.881130664868,
+      "score_general": 1281.9153590454061,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2915,7 +2915,17 @@
       "vendor": "Meta",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1281.8009828832085,
+      "score_general": 1281.8358729878146,
+      "score_code": null,
+      "has_free_api": false,
+      "free_api_providers": []
+    },
+    {
+      "name": "Mercury",
+      "vendor": "Inception-Ai",
+      "type": "paid",
+      "url": "https://lmarena.ai",
+      "score_general": 1281.2302902392978,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2925,7 +2935,7 @@
       "vendor": "Anthropic",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1280.9193255701298,
+      "score_general": 1280.953671274544,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2935,7 +2945,7 @@
       "vendor": "Xai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1280.6919731366395,
+      "score_general": 1280.7269166310193,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2945,7 +2955,7 @@
       "vendor": "Meta",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1279.1253886194238,
+      "score_general": 1279.0859163985951,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2955,7 +2965,7 @@
       "vendor": "Google",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1278.5576873786388,
+      "score_general": 1278.5921714971942,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2965,7 +2975,7 @@
       "vendor": "Mistral",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1277.0312721586192,
+      "score_general": 1276.982667398339,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2975,7 +2985,7 @@
       "vendor": "Meta",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1274.2131279367816,
+      "score_general": 1274.2892056515907,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2985,7 +2995,7 @@
       "vendor": "Tencent",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1274.0112254809621,
+      "score_general": 1274.0444564757383,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -2995,7 +3005,7 @@
       "vendor": "Google",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1273.493564852047,
+      "score_general": 1273.5280627167085,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3005,7 +3015,7 @@
       "vendor": "Openai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1271.6911380358924,
+      "score_general": 1271.7255302313383,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3015,7 +3025,7 @@
       "vendor": "Deepseek",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1271.2514467337883,
+      "score_general": 1271.2857694551112,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3025,7 +3035,7 @@
       "vendor": "Allenai",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1271.0474487822935,
+      "score_general": 1271.0068312010835,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3035,7 +3045,7 @@
       "vendor": "Alibaba",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1269.0186359174572,
+      "score_general": 1269.0533568915787,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3045,7 +3055,7 @@
       "vendor": "Mistral",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1266.1449546050135,
+      "score_general": 1266.179309081242,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3055,7 +3065,7 @@
       "vendor": "Mistral",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1265.3166565418398,
+      "score_general": 1265.3495253399055,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3065,7 +3075,7 @@
       "vendor": "Unknown",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1265.1402331166607,
+      "score_general": 1265.1747784143013,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3075,7 +3085,7 @@
       "vendor": "Openai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1263.4374815514514,
+      "score_general": 1263.4718440389988,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3085,7 +3095,7 @@
       "vendor": "Tencent",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1263.0102085260726,
+      "score_general": 1263.014761857935,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3095,7 +3105,7 @@
       "vendor": "Openai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1262.203785145246,
+      "score_general": 1262.2381652412728,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3105,7 +3115,7 @@
       "vendor": "Anthropic",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1262.0039123900344,
+      "score_general": 1262.0387761782372,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3115,7 +3125,7 @@
       "vendor": "Meta",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1260.9066307618414,
+      "score_general": 1260.9415215230135,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3125,7 +3135,7 @@
       "vendor": "Amazon",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1258.7015441910617,
+      "score_general": 1258.7297716729845,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3135,7 +3145,7 @@
       "vendor": "Allenai",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1255.7232802516207,
+      "score_general": 1255.7596450667088,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3145,7 +3155,7 @@
       "vendor": "Anthropic",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1255.3820160257578,
+      "score_general": 1255.4500759005896,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3155,7 +3165,7 @@
       "vendor": "Mistral",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1254.9202974265615,
+      "score_general": 1255.0486066476042,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3165,7 +3175,7 @@
       "vendor": "Unknown",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1248.3807406940728,
+      "score_general": 1248.4152858608206,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3175,7 +3185,7 @@
       "vendor": "Ibm",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1241.2663537357141,
+      "score_general": 1241.1361454907608,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3185,7 +3195,7 @@
       "vendor": "Google",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1239.3008828884745,
+      "score_general": 1239.3353939786193,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3195,7 +3205,7 @@
       "vendor": "Unknown",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1237.0238923559648,
+      "score_general": 1237.0584540724526,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3205,7 +3215,7 @@
       "vendor": "Mistral",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1233.5642748022547,
+      "score_general": 1233.596021321576,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3215,7 +3225,7 @@
       "vendor": "Google",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1231.3808387191336,
+      "score_general": 1231.415583452606,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3225,7 +3235,7 @@
       "vendor": "Alibaba",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1230.0418991861598,
+      "score_general": 1230.0775680042993,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3235,7 +3245,7 @@
       "vendor": "Cohere",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1228.8984024541421,
+      "score_general": 1228.9329531164708,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3245,7 +3255,7 @@
       "vendor": "Amazon",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1228.4927044159351,
+      "score_general": 1228.5267407879987,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3255,7 +3265,7 @@
       "vendor": "Nvidia",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1227.9906524618543,
+      "score_general": 1228.0248074954438,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3265,7 +3275,7 @@
       "vendor": "Google",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1227.0638908871254,
+      "score_general": 1227.0984520970114,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3275,7 +3285,7 @@
       "vendor": "Zai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1225.9085735191227,
+      "score_general": 1225.9430293903047,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3285,7 +3295,7 @@
       "vendor": "Google",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1225.8566918647332,
+      "score_general": 1225.8913645518624,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3295,7 +3305,7 @@
       "vendor": "Nvidia",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1224.8137723092823,
+      "score_general": 1224.8482288105417,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3305,7 +3315,7 @@
       "vendor": "Cohere",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1224.0090982715062,
+      "score_general": 1224.0439153390998,
       "score_code": null,
       "has_free_api": true,
       "free_api_providers": [
@@ -3320,7 +3330,7 @@
       "vendor": "Meta",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1220.796157950008,
+      "score_general": 1220.83066250793,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3330,7 +3340,7 @@
       "vendor": "Anthropic",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1218.037740112644,
+      "score_general": 1218.0721780423264,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3340,7 +3350,7 @@
       "vendor": "Allenai",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1217.9362040455753,
+      "score_general": 1217.960546302101,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3350,7 +3360,7 @@
       "vendor": "Unknown",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1217.919930256927,
+      "score_general": 1217.9544746108472,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3360,7 +3370,7 @@
       "vendor": "Microsoft",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1216.6916622044332,
+      "score_general": 1216.724920402483,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3370,7 +3380,7 @@
       "vendor": "Amazon",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1208.428667177594,
+      "score_general": 1208.4627862364669,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3380,7 +3390,7 @@
       "vendor": "Google",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1207.3953043581457,
+      "score_general": 1207.4300615336474,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3390,7 +3400,7 @@
       "vendor": "Openai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1206.0078945274297,
+      "score_general": 1206.0423087880595,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3400,7 +3410,7 @@
       "vendor": "Cohere",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1203.8301589257026,
+      "score_general": 1203.8646280272278,
       "score_code": null,
       "has_free_api": true,
       "free_api_providers": [
@@ -3415,7 +3425,7 @@
       "vendor": "Alibaba",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1203.2718789655846,
+      "score_general": 1203.306396606899,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3425,7 +3435,7 @@
       "vendor": "Tencent",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1201.9271081708025,
+      "score_general": 1201.9612307846614,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3435,7 +3445,7 @@
       "vendor": "Anthropic",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1194.6799789417971,
+      "score_general": 1194.7143624820405,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3445,7 +3455,7 @@
       "vendor": "Allenai",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1193.3057421149924,
+      "score_general": 1193.3421709692095,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3455,7 +3465,7 @@
       "vendor": "Deepseek",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1191.1900054259324,
+      "score_general": 1191.2244712220581,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3465,7 +3475,7 @@
       "vendor": "Mistral",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1190.9171893890093,
+      "score_general": 1190.9513555309397,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3475,7 +3485,7 @@
       "vendor": "Cohere",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1187.358811451874,
+      "score_general": 1187.393372981739,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3485,7 +3495,7 @@
       "vendor": "Unknown",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1186.6754773862258,
+      "score_general": 1186.710057382279,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3495,7 +3505,7 @@
       "vendor": "Meta",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1186.5767814206476,
+      "score_general": 1186.6116437865162,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3505,7 +3515,7 @@
       "vendor": "Openai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1186.00540767228,
+      "score_general": 1186.0398681739857,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3515,7 +3525,7 @@
       "vendor": "Cohere",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1185.1120830882921,
+      "score_general": 1185.1473587854998,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3525,7 +3535,7 @@
       "vendor": "Mistral",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1176.476203154887,
+      "score_general": 1176.5106475454486,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3535,7 +3545,7 @@
       "vendor": "Alibaba",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1174.5699646473604,
+      "score_general": 1174.6044241396307,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3545,7 +3555,7 @@
       "vendor": "Unknown",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1172.957749445615,
+      "score_general": 1172.9922252201955,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3555,7 +3565,7 @@
       "vendor": "Unknown",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1170.431676284298,
+      "score_general": 1170.4661275428066,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3565,7 +3575,7 @@
       "vendor": "Alibaba",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1166.151253819296,
+      "score_general": 1166.185686097836,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3575,7 +3585,7 @@
       "vendor": "Meta",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1165.6025181119908,
+      "score_general": 1165.6370165560397,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3585,7 +3595,7 @@
       "vendor": "Mistral",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1165.1371949811414,
+      "score_general": 1165.1716148248183,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3595,7 +3605,7 @@
       "vendor": "Unknown",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1164.9872862999239,
+      "score_general": 1165.0217399190126,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3605,7 +3615,7 @@
       "vendor": "Cohere",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1163.1333145753879,
+      "score_general": 1163.1677681850797,
       "score_code": null,
       "has_free_api": true,
       "free_api_providers": [
@@ -3620,7 +3630,7 @@
       "vendor": "Mistral",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1161.9855915037028,
+      "score_general": 1162.0201103645459,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3630,7 +3640,7 @@
       "vendor": "Alibaba",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1161.7917867179865,
+      "score_general": 1161.8267104083566,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3640,7 +3650,7 @@
       "vendor": "Unknown",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1158.4448601268357,
+      "score_general": 1158.4793724076442,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3650,7 +3660,7 @@
       "vendor": "Google",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1155.7772562343337,
+      "score_general": 1155.811990883774,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3660,7 +3670,7 @@
       "vendor": "Ibm",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1149.5249103437916,
+      "score_general": 1149.5612152966587,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3670,7 +3680,7 @@
       "vendor": "Google",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1148.846987098898,
+      "score_general": 1148.8813842428017,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3680,7 +3690,7 @@
       "vendor": "Unknown",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1143.6911829441801,
+      "score_general": 1143.7256088494778,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3690,7 +3700,7 @@
       "vendor": "Microsoft",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1137.5488291695099,
+      "score_general": 1137.5833316463613,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3700,7 +3710,7 @@
       "vendor": "Alibaba",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1137.2012202202238,
+      "score_general": 1137.235666341192,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3710,7 +3720,7 @@
       "vendor": "Unknown",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1132.0417287443236,
+      "score_general": 1132.076149998341,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3720,7 +3730,7 @@
       "vendor": "Mistral",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1131.556843764929,
+      "score_general": 1131.5912957045134,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3730,7 +3740,7 @@
       "vendor": "Google",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1130.5368555220416,
+      "score_general": 1130.571236210089,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3740,7 +3750,7 @@
       "vendor": "Unknown",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1128.4687211369874,
+      "score_general": 1128.5031425779346,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3750,7 +3760,7 @@
       "vendor": "Alibaba",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1127.6921085784948,
+      "score_general": 1127.7265419783325,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3760,7 +3770,7 @@
       "vendor": "Ibm",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1127.406828164339,
+      "score_general": 1127.4431465571492,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3770,7 +3780,7 @@
       "vendor": "Openai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1124.9190060708509,
+      "score_general": 1124.9534489993584,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3780,7 +3790,7 @@
       "vendor": "Unknown",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1121.0332519172273,
+      "score_general": 1121.067643135521,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3790,7 +3800,7 @@
       "vendor": "Microsoft",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1119.5188891928021,
+      "score_general": 1119.5532773636455,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3800,7 +3810,7 @@
       "vendor": "Unknown",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1118.8670246300937,
+      "score_general": 1118.901467252906,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3810,7 +3820,7 @@
       "vendor": "Meta",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1115.2260104716445,
+      "score_general": 1115.2604274499422,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3820,7 +3830,7 @@
       "vendor": "Mistral",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1112.0370166980404,
+      "score_general": 1112.0714171401119,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3830,7 +3840,7 @@
       "vendor": "Microsoft",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1109.821624456856,
+      "score_general": 1109.8560925692445,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3840,7 +3850,7 @@
       "vendor": "Meta",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1109.5331296413826,
+      "score_general": 1109.5676576372616,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3850,7 +3860,7 @@
       "vendor": "Unknown",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1107.6589915183847,
+      "score_general": 1107.6933979558223,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3860,7 +3870,7 @@
       "vendor": "Unknown",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1106.6065365055406,
+      "score_general": 1106.6409378952685,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3870,7 +3880,7 @@
       "vendor": "Unknown",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1105.2579815425372,
+      "score_general": 1105.2923602441383,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3880,7 +3890,7 @@
       "vendor": "Deepseek",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1105.0274615570188,
+      "score_general": 1105.0618534003756,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3890,7 +3900,7 @@
       "vendor": "Unknown",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1100.973302279162,
+      "score_general": 1101.007763710977,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3900,7 +3910,7 @@
       "vendor": "Nvidia",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1098.0883562945571,
+      "score_general": 1098.1227598253586,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3910,7 +3920,7 @@
       "vendor": "Unknown",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1097.0300105069225,
+      "score_general": 1097.0643984265616,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3920,7 +3930,7 @@
       "vendor": "Ibm",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1096.4424054609888,
+      "score_general": 1096.4765839745796,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3930,7 +3940,7 @@
       "vendor": "Openai",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1094.118822450789,
+      "score_general": 1094.153210197848,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3940,7 +3950,7 @@
       "vendor": "Google",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1093.9705729410132,
+      "score_general": 1094.0050354163418,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3950,7 +3960,7 @@
       "vendor": "Mistral",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1092.4969348182035,
+      "score_general": 1092.5313251875427,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3960,7 +3970,7 @@
       "vendor": "Mistral",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1089.5626190936116,
+      "score_general": 1089.5970328452445,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3970,7 +3980,7 @@
       "vendor": "Meta",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1084.4547032632006,
+      "score_general": 1084.4891047545657,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3980,7 +3990,7 @@
       "vendor": "Alibaba",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1083.4574160715067,
+      "score_general": 1083.491831173414,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -3990,7 +4000,7 @@
       "vendor": "Upstage",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1083.0848473983265,
+      "score_general": 1083.11924581523,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -4000,7 +4010,7 @@
       "vendor": "Mistral",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1080.9704366077347,
+      "score_general": 1081.0048368593357,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -4010,7 +4020,7 @@
       "vendor": "Microsoft",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1079.9529375838595,
+      "score_general": 1079.9875148492433,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -4020,7 +4030,7 @@
       "vendor": "Ibm",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1079.8457735849024,
+      "score_general": 1079.8799430845452,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -4030,7 +4040,7 @@
       "vendor": "Microsoft",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1076.5351294178604,
+      "score_general": 1076.5694735625907,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -4040,7 +4050,7 @@
       "vendor": "Microsoft",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1073.303839560287,
+      "score_general": 1073.3383384838232,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -4050,7 +4060,7 @@
       "vendor": "Unknown",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1069.4188946903257,
+      "score_general": 1069.4532851740114,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -4060,7 +4070,7 @@
       "vendor": "Unknown",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1068.6061117071583,
+      "score_general": 1068.6403947871431,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -4070,7 +4080,7 @@
       "vendor": "Meta",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1065.4808146729151,
+      "score_general": 1065.515200340284,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -4080,7 +4090,7 @@
       "vendor": "Unknown",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1058.3661494860423,
+      "score_general": 1058.4005163961847,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -4090,7 +4100,7 @@
       "vendor": "Unknown",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1057.6547634449485,
+      "score_general": 1057.6891350405854,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -4100,7 +4110,7 @@
       "vendor": "Meta",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1057.2389244081896,
+      "score_general": 1057.273280760078,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -4110,7 +4120,7 @@
       "vendor": "Google",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1056.1516611715963,
+      "score_general": 1056.1860800824734,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -4120,7 +4130,7 @@
       "vendor": "Meta",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1054.6335833509656,
+      "score_general": 1054.6681274902348,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -4130,7 +4140,7 @@
       "vendor": "Unknown",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1054.35022322068,
+      "score_general": 1054.3845899296134,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -4140,7 +4150,7 @@
       "vendor": "Meta",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1053.3952624691365,
+      "score_general": 1053.429654663046,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -4150,7 +4160,7 @@
       "vendor": "Unknown",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1053.375342597819,
+      "score_general": 1053.4096214657923,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -4160,7 +4170,7 @@
       "vendor": "Alibaba",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1051.0240270038194,
+      "score_general": 1051.0584342435955,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -4170,7 +4180,7 @@
       "vendor": "Microsoft",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1050.386113868775,
+      "score_general": 1050.4205768947618,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -4180,7 +4190,7 @@
       "vendor": "Unknown",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1042.019438944944,
+      "score_general": 1042.0540737480856,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -4190,7 +4200,7 @@
       "vendor": "Unknown",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1038.4363203393846,
+      "score_general": 1038.4706816718708,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -4200,7 +4210,7 @@
       "vendor": "Allenai",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1031.8073948212768,
+      "score_general": 1031.8417754225886,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -4210,7 +4220,7 @@
       "vendor": "Unknown",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1030.9430658598237,
+      "score_general": 1030.9774009875268,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -4220,7 +4230,7 @@
       "vendor": "Google",
       "type": "paid",
       "url": "https://lmarena.ai",
-      "score_general": 1027.2340464313986,
+      "score_general": 1027.2683741269384,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -4230,7 +4240,7 @@
       "vendor": "Mistral",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1023.5039925285337,
+      "score_general": 1023.5383872464981,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -4240,7 +4250,7 @@
       "vendor": "Google",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1022.2203327388379,
+      "score_general": 1022.2548037361124,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -4250,7 +4260,7 @@
       "vendor": "Google",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 1002.1433284827403,
+      "score_general": 1002.1776946348981,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -4260,7 +4270,7 @@
       "vendor": "Alibaba",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 997.2308108785187,
+      "score_general": 997.2651355200779,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -4270,7 +4280,7 @@
       "vendor": "Unknown",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 989.6045853292583,
+      "score_general": 989.6388233985582,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -4280,7 +4290,7 @@
       "vendor": "Z.ai",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 972.0339096439873,
+      "score_general": 972.068267821826,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -4290,7 +4300,7 @@
       "vendor": "OpenAI",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 956.1767383617344,
+      "score_general": 956.2109225579038,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -4300,7 +4310,7 @@
       "vendor": "Unknown",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 955.214383367043,
+      "score_general": 955.2486171566563,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -4310,7 +4320,7 @@
       "vendor": "Unknown",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 948.3812719602374,
+      "score_general": 948.4154907637134,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -4320,7 +4330,7 @@
       "vendor": "Z.ai",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 938.6227565524753,
+      "score_general": 938.65705401181,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -4330,7 +4340,7 @@
       "vendor": "Unknown",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 932.8058723337074,
+      "score_general": 932.8400848290004,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -4340,7 +4350,7 @@
       "vendor": "Z.ai",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 918.4597192427586,
+      "score_general": 918.49391594062,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -4350,7 +4360,7 @@
       "vendor": "Unknown",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 916.0616436603157,
+      "score_general": 916.0958389261754,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -4360,7 +4370,7 @@
       "vendor": "Unknown",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 894.3942407099178,
+      "score_general": 894.428410206836,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -4370,7 +4380,7 @@
       "vendor": "Unknown",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 866.5685617122078,
+      "score_general": 866.6027664451882,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -4380,7 +4390,7 @@
       "vendor": "Unknown",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 851.1228145689051,
+      "score_general": 851.1569600969572,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
@@ -4390,7 +4400,7 @@
       "vendor": "Meta",
       "type": "free",
       "url": "https://lmarena.ai",
-      "score_general": 833.5055261920047,
+      "score_general": 833.5395025231703,
       "score_code": null,
       "has_free_api": false,
       "free_api_providers": []
