@@ -6032,5 +6032,19 @@
     "vendor": "Moonshot",
     "type": "paid",
     "url": "https://lmarena.ai"
+  },
+  "Claude Opus 5.6 (Medium)": {
+    "arena_name": "Claude Opus 5.6 (Medium)",
+    "name": "Claude Opus 5.6 (Medium)",
+    "vendor": "Anthropic",
+    "type": "paid",
+    "url": "https://lmarena.ai"
+  },
+  "Claude Sonnet 5.6 (Medium)": {
+    "arena_name": "Claude Sonnet 5.6 (Medium)",
+    "name": "Claude Sonnet 5.6 (Medium)",
+    "vendor": "Anthropic",
+    "type": "paid",
+    "url": "https://lmarena.ai"
   }
 }
