@@ -6046,5 +6046,12 @@
     "vendor": "Anthropic",
     "type": "paid",
     "url": "https://lmarena.ai"
+  },
+  "Muse Glimmer 1.5 (xhigh)": {
+    "arena_name": "Muse Glimmer 1.5 (xhigh)",
+    "name": "Muse Glimmer 1.5 (xhigh)",
+    "vendor": "Meta",
+    "type": "free",
+    "url": "https://lmarena.ai"
   }
 }
